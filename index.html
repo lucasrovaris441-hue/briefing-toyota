@@ -1,0 +1,1060 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive">
+<title>Toyota pós-alinhamento Desirée</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Instrument+Serif:ital@0;1&family=EB+Garamond:ital,wght@1,400&family=Bebas+Neue&family=Archivo:wdth,wght@125,800&display=swap">
+<style>
+/* Layout: feed claro da Toyota. Página branca, abas fixas no topo, cartões que abrem como no projeto da Dra. Pietra. */
+:root{
+  --bg:#f6f6f4; --paper:#ffffff; --ink:#151515; --mute:#5f6166; --line:#e3e3df;
+  --red:#eb0a1e; --red-soft:#fdecee; --ok:#157a46; --ok-soft:#e5f4ec; --aj:#a35b00; --aj-soft:#fff2df;
+  --note:#fff6c9; --note-ink:#6b5600;
+  --f-b:"Inter",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
+  --f-s:"Instrument Serif","Times New Roman",Georgia,serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{background:var(--bg);color:var(--ink);font-family:var(--f-b);font-size:15px;line-height:1.55;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;background:var(--paper)}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{text-wrap:balance;margin:0}
+p{margin:0}
+
+/* topo */
+.top{background:var(--paper);border-bottom:1px solid var(--line)}
+.top .wrap{padding-block:28px 22px;display:grid;gap:14px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.brand img{width:34px}
+.top h1{font-size:clamp(30px,5.4vw,54px);font-weight:900;letter-spacing:-.035em;line-height:1}
+.top h1 em{font-family:var(--f-s);font-weight:400;font-style:italic;letter-spacing:-.01em;color:var(--red)}
+.top .lead{max-width:62ch;color:var(--mute);font-size:16px}
+.meta{display:flex;flex-wrap:wrap;gap:8px}
+.chip{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:999px;padding:4px 11px;font-size:12.5px;font-weight:600;background:var(--paper)}
+
+/* abas */
+.tabs{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.tabs .wrap{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;padding-block:8px}
+.tabs .wrap::-webkit-scrollbar{display:none}
+.tab{flex:0 0 auto;border:0;background:transparent;font:600 14px var(--f-b);color:var(--mute);padding:9px 14px;border-radius:999px;cursor:pointer;white-space:nowrap}
+.tab:hover{color:var(--ink);background:var(--bg)}
+.tab[aria-selected="true"]{background:var(--ink);color:#fff}
+.tab:focus-visible,.btn:focus-visible,summary:focus-visible,textarea:focus-visible,select:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+
+/* seções */
+main .wrap{padding-block:30px 80px}
+.pane{display:grid;gap:34px}
+.sec{display:grid;gap:14px}
+.eyebrow{font-size:11.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--red)}
+.sec h2{font-size:clamp(24px,3.6vw,34px);font-weight:900;letter-spacing:-.03em;line-height:1.08}
+.sec h2 em{font-family:var(--f-s);font-style:italic;font-weight:400;letter-spacing:0}
+.sec > p,.txt{max-width:68ch;color:#2a2b2e}
+.box{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:20px}
+.quote{font-family:var(--f-s);font-style:italic;font-size:clamp(21px,2.6vw,27px);line-height:1.22;max-width:40ch}
+.quote small{display:block;font-family:var(--f-b);font-style:normal;font-size:12.5px;color:var(--mute);margin-top:8px}
+ul.clean{margin:0;padding-left:1.1em;display:grid;gap:6px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:14px}
+.grid2>*,.grid3>*{min-width:0}
+.k{font-size:11.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);margin-bottom:4px}
+.tblw{overflow-x:auto;border:1px solid var(--line);border-radius:14px;background:var(--paper)}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:14px}
+th,td{text-align:left;vertical-align:top;padding:12px 14px;border-bottom:1px solid var(--line)}
+th{font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);font-weight:700;background:#fafaf8}
+tr:last-child td{border-bottom:0}
+td.no{color:#8a1520}
+td.yes{color:#0f5a34;font-weight:500}
+.pend{display:inline-block;background:var(--aj-soft);color:var(--aj);font-weight:700;font-size:12px;border-radius:6px;padding:1px 7px}
+.redline{height:3px;width:56px;background:var(--red);border-radius:3px}
+
+/* cartões de peça */
+.list{display:grid;gap:14px}
+.sc{background:var(--paper);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.sc[data-st="ok"]{border-color:#9fd3b7}
+.sc[data-st="aj"]{border-color:#f0c27e}
+.sc>summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:14px;padding:16px 18px}
+.sc>summary::-webkit-details-marker{display:none}
+.num{width:44px;height:44px;border-radius:12px;background:var(--bg);display:grid;place-items:center;font-weight:800;font-size:14px}
+.sc[data-st="ok"] .num{background:var(--ok-soft);color:var(--ok)}
+.sc[data-st="aj"] .num{background:var(--aj-soft);color:var(--aj)}
+.st h3{font-size:18px;font-weight:700;letter-spacing:-.015em;line-height:1.25}
+.st .sub{font-size:13px;color:var(--mute);margin-top:2px}
+.badge{font-size:12px;font-weight:700;border-radius:999px;padding:4px 10px;white-space:nowrap;background:var(--bg);color:var(--mute)}
+.sc[data-st="ok"] .badge{background:var(--ok-soft);color:var(--ok)}
+.sc[data-st="aj"] .badge{background:var(--aj-soft);color:var(--aj)}
+.chev{transition:transform .2s}
+.sc[open] .chev{transform:rotate(180deg)}
+.body{padding:4px 18px 20px;display:grid;gap:18px}
+.split{display:grid;grid-template-columns:minmax(0,360px) minmax(0,1fr);gap:24px;align-items:start}
+.split.wide{grid-template-columns:1fr}@media (max-width:760px){.split{grid-template-columns:1fr}}
+.fields{display:grid;gap:14px;min-width:0}
+.f .k{margin-bottom:3px}
+.f p,.f li{font-size:14.5px}
+.cap{background:#fafaf8;border:1px solid var(--line);border-radius:12px;padding:40px 14px 12px;white-space:pre-wrap;font-size:14px;position:relative}
+.cap .cp{position:absolute;top:8px;right:8px}
+.mini{font-size:12.5px;color:var(--mute)}
+.warn{background:var(--aj-soft);border-radius:10px;padding:10px 12px;font-size:13.5px;color:#6e3f00}
+.dont{background:var(--red-soft);border-radius:10px;padding:10px 12px;font-size:13.5px;color:#7a0c17}
+.refs{display:flex;flex-wrap:wrap;gap:8px}
+.rf{display:flex;align-items:center;gap:8px;text-decoration:none;border:1px solid var(--line);border-radius:10px;padding:5px 10px 5px 5px;font-size:12.5px;font-weight:600;background:var(--paper);max-width:100%}
+.rf img{width:34px;height:34px;object-fit:cover;border-radius:6px;flex:0 0 auto}
+.rf:hover{border-color:var(--ink)}
+.acts{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.btn{border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:9px 16px;font:600 14px var(--f-b);cursor:pointer;color:var(--ink)}
+.btn:hover{border-color:var(--ink)}
+.btn.ok[aria-pressed="true"]{background:var(--ok);border-color:var(--ok);color:#fff}
+.btn.aj[aria-pressed="true"]{background:var(--aj);border-color:var(--aj);color:#fff}
+.btn.sm{padding:5px 11px;font-size:12.5px}
+.btn.dark{background:var(--ink);color:#fff;border-color:var(--ink)}
+textarea{width:100%;min-height:74px;border:1px solid var(--line);border-radius:12px;padding:10px 12px;font:14px/1.5 var(--f-b);resize:vertical;background:var(--paper);color:var(--ink)}
+.sel{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13.5px}
+select{font:600 14px var(--f-b);border:1px solid var(--line);border-radius:999px;padding:7px 12px;background:var(--paper);color:var(--ink)}
+.takes{margin:0;padding:0;list-style:none;display:grid;gap:8px;counter-reset:t}
+.takes li{counter-increment:t;display:grid;grid-template-columns:28px 1fr;gap:10px;align-items:start;font-size:14.5px}
+.takes li::before{content:counter(t);width:26px;height:26px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font-size:12px;font-weight:700}
+
+/* referências */
+.refcard{background:var(--paper);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:grid;grid-template-rows:auto 1fr}
+.refcard .im{aspect-ratio:4/5;background:#eee;overflow:hidden;position:relative}
+.refcard .im img{width:100%;height:100%;object-fit:cover;display:block}
+.refcard .im .who{position:absolute;left:10px;top:10px;background:rgba(255,255,255,.92);border-radius:999px;padding:3px 10px;font-size:12px;font-weight:700}
+.refcard .bd{padding:14px 16px 16px;display:grid;gap:10px;align-content:start}
+.refcard h3{font-size:16.5px;font-weight:700;letter-spacing:-.01em;line-height:1.3}
+.refcard .q{font-family:var(--f-s);font-style:italic;font-size:19px;line-height:1.25}
+.refcard .ts{font-size:12px;color:var(--mute)}
+.uses{display:flex;flex-wrap:wrap;gap:6px}
+.use{font-size:12px;font-weight:700;background:var(--bg);border-radius:6px;padding:2px 8px;text-decoration:none;cursor:pointer;border:0;font-family:var(--f-b);color:var(--ink)}
+.use:hover{background:var(--ink);color:#fff}
+.open{font-size:13px;font-weight:700;color:var(--red);text-decoration:none}
+
+/* fontes */
+.fontbox{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:22px;display:grid;gap:10px}
+.fontbox.rec{border:2px solid var(--ink)}
+.fp-b{font-weight:800;letter-spacing:-.035em;line-height:.95;font-size:clamp(34px,5vw,48px)}
+.fp-s{font-family:var(--f-s);font-style:italic;line-height:.95;font-size:clamp(40px,6vw,58px);color:var(--red)}
+.fp-g{font-family:"EB Garamond",Georgia,serif;font-style:italic;font-weight:400;line-height:.95;font-size:clamp(38px,5.6vw,54px);color:var(--red)}
+.fp-blk{font-weight:900}
+.swatches{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:10px}
+.sw{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--paper);font-size:12.5px}
+.sw i{display:block;height:64px}
+.sw div{padding:8px 10px}
+.sw b{display:block;font-size:13px}
+
+/* resumo */
+.sum{background:var(--ink);color:#fff;border-radius:18px;padding:22px;display:grid;gap:14px}
+.sum h2{color:#fff}
+.sum .row{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr));gap:10px}
+.sum .n{background:rgba(255,255,255,.08);border-radius:12px;padding:12px 14px}
+.sum .n b{display:block;font-size:30px;font-weight:800;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.sum .n span{font-size:12.5px;color:#c9c9c9}
+.sum pre{white-space:pre-wrap;background:rgba(255,255,255,.06);border-radius:12px;padding:14px;font:13px/1.5 ui-monospace,Consolas,monospace;margin:0;max-height:320px;overflow:auto;color:#eee}
+.sum .btn{background:#fff;color:var(--ink);border-color:#fff}
+.toast{font-size:13px;color:#b9f0cf;min-height:1em}
+
+/* ===== artes de rascunho ===== */
+.mock{display:grid;gap:8px}
+.mock .lbl{font-size:12px;color:var(--mute)}
+.frames{display:grid;grid-auto-flow:column;grid-auto-columns:min(78%,250px);gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}
+.frames>div{scroll-snap-align:start;display:grid;gap:5px;min-width:0}
+.frames .fn{font-size:11.5px;color:var(--mute);font-weight:600}
+.art{position:relative;aspect-ratio:4/5;width:100%;max-width:100%;overflow:hidden;border-radius:8px;container-type:inline-size;background:#fff;color:#111;font-family:var(--f-b);box-shadow:0 1px 0 rgba(0,0,0,.04),0 8px 24px -14px rgba(0,0,0,.35)}
+.art.st9{aspect-ratio:9/16}
+.art .b{font-weight:900;letter-spacing:-.04em;line-height:.9}
+.art .s{font-family:var(--f-s);font-style:italic;font-weight:400;line-height:.92;letter-spacing:-.01em}
+.art .abs{position:absolute}
+/* artes: fonte da capa do Japa (condensada pesada em caixa alta) */
+.art .b,.art .s{font-family:"Bebas Neue",Anton,Impact,"Arial Narrow",sans-serif;font-style:normal;font-weight:400;text-transform:uppercase;letter-spacing:.005em;line-height:.86}
+.jp{font-family:"Bebas Neue",Anton,Impact,"Arial Narrow",sans-serif;font-weight:400;line-height:.84;letter-spacing:0}
+.jw{font-family:"Archivo","Arial Black",sans-serif;font-stretch:125%;font-weight:800;letter-spacing:.06em;text-transform:uppercase;line-height:1}
+.art .lg{position:absolute;left:5cqw;bottom:4.6cqw;display:flex;align-items:center;gap:1.6cqw;font-weight:800;font-size:2.7cqw;letter-spacing:.14em;z-index:9}
+.art .lg img{width:7cqw;height:auto}
+.art .lg.w{color:#fff}
+.art .lg.w img{filter:invert(1)}
+.art .tag{position:absolute;z-index:10;background:var(--note);color:var(--note-ink);font-weight:700;font-size:2.5cqw;line-height:1.25;border-radius:1.2cqw;padding:1cqw 1.8cqw;max-width:62cqw;box-shadow:0 1px 3px rgba(0,0,0,.15)}
+.art .car{position:absolute;height:auto;pointer-events:none}
+.art .seal{position:absolute;border-radius:50%;display:grid;place-items:center;text-align:center;font-weight:800;letter-spacing:.06em}
+.art .foot{position:absolute;right:5cqw;bottom:4.8cqw;font-size:2.2cqw;opacity:.7;z-index:9}
+
+/* D1 */
+.d1{background:linear-gradient(180deg,#0d1a2f 0%,#1c3152 58%,#2a3e5e 100%);color:#fff}
+.d1 .snow{position:absolute;inset:0;background-image:radial-gradient(circle,rgba(255,255,255,.9) 0 .35cqw,transparent .45cqw),radial-gradient(circle,rgba(255,255,255,.6) 0 .25cqw,transparent .35cqw);background-size:13cqw 13cqw,9cqw 9cqw;background-position:0 0,4cqw 6cqw;animation:snow 9s linear infinite;opacity:.75}
+@keyframes snow{to{background-position:0 130cqw,4cqw 136cqw}}
+.d1 .fac{position:absolute;left:5cqw;right:5cqw;bottom:0;height:62cqw;background:linear-gradient(180deg,#e9ebee,#d3d7dc);border-radius:1cqw 1cqw 0 0}
+.d1 .sign{position:absolute;left:0;right:0;top:0;height:11cqw;background:#f7f7f7;display:flex;align-items:center;justify-content:center;gap:2cqw;font-weight:800;letter-spacing:.3em;font-size:3.6cqw;color:#1a1a1a;border-radius:1cqw 1cqw 0 0}
+.d1 .sign img{width:7cqw}
+.d1 .bowv{position:absolute;top:0;bottom:0;left:82%;width:3cqw;background:#c40f22;opacity:.95}
+.d1 .bowk{position:absolute;top:-2.5cqw;left:calc(82% - 5.5cqw);width:14cqw;height:8cqw;background:radial-gradient(ellipse at 30% 50%,#d4142a 0 45%,transparent 47%),radial-gradient(ellipse at 70% 50%,#d4142a 0 45%,transparent 47%);z-index:3}
+.d1 .glass{position:absolute;left:4cqw;right:4cqw;top:15cqw;bottom:0;background:linear-gradient(180deg,#203651,#0f1c2e);overflow:hidden}
+.d1 .glass .car{width:80cqw;left:5cqw;bottom:2cqw;filter:brightness(1.05)}
+.d1 .glass::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 40%,rgba(255,255,255,.12) 50%,transparent 60%)}
+.d1 .bulbs{position:absolute;left:5cqw;right:5cqw;bottom:61cqw;height:4cqw}
+.d1 .bulbs i{position:absolute;top:0;width:1.6cqw;height:1.6cqw;border-radius:50%;background:#ffd48a;box-shadow:0 0 2.5cqw 1cqw rgba(255,200,110,.7);animation:tw 1.8s ease-in-out infinite}
+@keyframes tw{50%{opacity:.25;box-shadow:none}}
+/* D2 */
+.d2{background:radial-gradient(circle at 75% 25%,#fffaf0 0,#f1e3cc 55%,#e2cdac 100%)}
+.d2 .bok{position:absolute;inset:0;background-image:radial-gradient(circle at 15% 30%,rgba(255,214,140,.55) 0 3cqw,transparent 3.4cqw),radial-gradient(circle at 85% 12%,rgba(255,214,140,.5) 0 2.4cqw,transparent 2.8cqw),radial-gradient(circle at 60% 48%,rgba(255,226,170,.5) 0 4cqw,transparent 4.4cqw),radial-gradient(circle at 92% 60%,rgba(255,214,140,.45) 0 2cqw,transparent 2.4cqw)}
+.d2 .bg-car{width:92cqw;right:-14cqw;top:46cqw;filter:blur(.55cqw) saturate(.75);opacity:.8}
+.d2 .floor{position:absolute;left:0;right:0;bottom:0;height:30cqw;background:linear-gradient(180deg,rgba(120,70,40,0) 0,rgba(120,70,40,.18) 100%)}
+.d2 .toy{width:48cqw;left:4cqw;bottom:13cqw;filter:sepia(.85) saturate(1.3) contrast(1.05) brightness(.95);transform:rotate(-3deg)}
+/* D3 */
+.d3{background:#f7f7f4}
+.d3 .grid{position:absolute;left:11cqw;right:11cqw;top:37cqw;display:grid;grid-template-columns:repeat(11,1fr);gap:.4cqw;padding:3cqw;border-radius:3cqw;background:#fff;box-shadow:0 0 0 .3cqw #e4e4de}
+.d3 .grid span{display:grid;place-items:center;aspect-ratio:1;font-weight:700;font-size:4cqw;color:#1b1b1b}
+.d3 .sil{width:110cqw;left:-5cqw;bottom:-14cqw;opacity:.07;filter:grayscale(1)}
+/* GR */
+.gr{background:#0b0b0b;color:#fff}
+</style>
+
+<header class="hero">
+  <div class="wrap hero-in">
+    <div class="hero-top">
+      <span class="brandmark"><img src="img/logo-toyota.svg" alt="Toyota">TOYOTA</span>
+      <span class="tiny">T-Drive · Quality · T-Service Guarulhos</span>
+      <span class="tiny">25.11.2026</span>
+    </div>
+    <h1><span class="l1">Briefings</span><span class="l2">pós-alinhamento</span><span class="l3">com a Desirée</span></h1>
+    <div class="hero-car" id="car" role="button" tabindex="0" aria-label="Acelerar o GR Supra"><span class="puff"><i></i><i></i><i></i><i></i></span><div class="car-run"><span class="speed"></span><span class="flame"></span><div class="car-tilt"><span class="car-floor"></span><img src="img/car/gr-supra.png" alt="Toyota GR Supra vermelho"><span class="car-shine"></span><span class="lamp"></span></div></div><span class="car-hint"><b></b>Clique no Supra para acelerar (com som)</span></div>
+    <p class="lead">O que a Dê pediu, separado por quem faz: designer, César e social. Cada peça com a referência ao lado.</p>
+    <div class="stats">
+      <div><b data-n="11">11</b><span>peças de design</span></div>
+      <div><b data-n="8">8</b><span>ideias de vídeo</span></div>
+      <div><b data-n="25">25</b><span>referências</span></div>
+      <div><b data-n="4">4</b><span>ações de social</span></div>
+    </div>
+  </div>
+  <div class="marquee" aria-label="Referências da Desirée"><div class="track" id="mq"></div></div>
+</header>
+
+<nav class="tabs" aria-label="Abas">
+  <div class="wrap" role="tablist">
+    <button class="tab" role="tab" data-t="geral">Visão geral</button>
+    <button class="tab" role="tab" data-t="designer">Designer</button>
+    <button class="tab" role="tab" data-t="conteudos">Conteúdos</button>
+    <button class="tab" role="tab" data-t="alteracoes">Alterações</button>
+    <button class="tab" role="tab" data-t="cesar">César</button>
+    <button class="tab" role="tab" data-t="social">Social</button>
+    <button class="tab" role="tab" data-t="referencias">Referências</button>
+    <button class="tab" role="tab" data-t="validacao">Validação</button>
+  </div>
+</nav>
+
+<main><div class="wrap">
+
+<!-- ============ VISÃO GERAL ============ -->
+<section class="pane" id="p-geral">
+  <div class="sec">
+    <div class="eyebrow">Por onde começar</div>
+    <h2>Escolha a sua parte, <em>tudo está aqui.</em></h2>
+  </div>
+  <div class="tiles">
+    <button class="tile" data-tab="designer"><img src="img/ref/japa-reels.jpg" alt=""><span class="tc">Para a designer</span><b>Designer</b><span class="td">Identidade, fontes, antes e depois</span></button>
+    <button class="tile car" data-tab="conteudos" style="background:#eb0a1e"><img src="img/car/corolla-cross-2.png" alt=""><span class="tc">11 peças</span><b>Conteúdos</b><span class="td">Briefing e referência de cada peça</span></button>
+    <button class="tile" data-tab="alteracoes"><img src="img/alt/anexo5.png" alt=""><span class="tc">8 artes</span><b>Alterações</b><span class="td">O pedido da Dê para as artes de 19/11</span></button>
+    <button class="tile" data-tab="cesar"><img src="img/ref/patio-corrida.jpg" alt=""><span class="tc">8 ideias</span><b>César</b><span class="td">Ideias de gravação e referências</span></button>
+    <button class="tile" data-tab="social"><img src="img/ref/toyota-global.webp" alt=""><span class="tc">4 ações</span><b>Social</b><span class="td">Destaques, Corolla Deck, trinca e bio</span></button>
+    <button class="tile" data-tab="referencias"><img src="img/ref/patio-pokemon.jpg" alt=""><span class="tc">25 referências</span><b>Referências</b><span class="td">Cada link com o que a Dê falou</span></button>
+    <button class="tile car" data-tab="validacao" style="background:#151515"><img src="img/car/gr-corolla.png" alt=""><span class="tc">Aprovação</span><b>Validação</b><span class="td">Aprovar e copiar o resumo</span></button>
+  </div>
+  <div class="sec">
+    <div class="eyebrow">1. Para onde a gente vai</div>
+    <h2>O próximo passo: <em>texto integrado à cena</em> e conversa com o cliente.</h2>
+    <p>Nós somos concessionária. A montadora fala para a mídia; a nossa função é vender, para o cliente. Tudo que a gente publica precisa trazer esse cliente até a loja.</p>
+  </div>
+  <div class="grid3">
+    <div class="box"><div class="k">Mais ousadia no layout</div><p class="txt">A base com box já funciona, mas dá para ir além: o texto pode entrar na foto, passar por trás do carro e ganhar movimento. Falta um pouco mais de criação em cima da base.</p></div>
+    <div class="box"><div class="k">Um feed que conversa</div><p class="txt">Quando um post de desejo fica ao lado de um bloco de texto, a página perde unidade. A ideia é que todos sigam a mesma linha visual.</p></div>
+    <div class="box"><div class="k">Variar a mensagem</div><p class="txt">Yaris Cross líder, primeiro do Brasil, número 1: são três posts com a mesma mensagem. Vale mostrar o que a liderança muda para o cliente e seguir para outro assunto.</p></div>
+    <div class="box"><div class="k">Falar como concessionária</div><p class="txt">A peça da fábrica de Sorocaba ficou com a voz da montadora (engenharia, empregos, investimento). Para nós, o caminho é contar o que aquilo muda para quem vai comprar.</p></div>
+    <div class="box"><div class="k">Pensar no nosso cliente</div><p class="txt">O nosso cliente tem 35+, e os mais velhos estão no Facebook: usam o celular com letra grande e nem sempre dão zoom. Letra generosa e fotos reais no lugar de rostos de IA.</p></div>
+    <div class="box"><div class="k">Autonomia na criação</div><p class="txt">Quando a Dê aponta um ajuste, a frase dela é a direção, não o texto final. Vocês têm liberdade para propor o jeito de chegar lá.</p></div>
+  </div>
+  <div class="box" style="display:grid;gap:14px">
+    <p class="txt"><b>A oportunidade é real.</b> Temos um dos melhores produtos do mercado num segmento que sempre foi quadrado e parado. Ano que vem chegam RAV4, Hilux e o Corolla Deck, carros de status. É a chance de o nosso conteúdo subir de nível junto com eles, e o time tem tudo para fazer isso acontecer.</p>
+  </div>
+
+  <div class="sec">
+    <div class="eyebrow">2. Regras de ouro</div>
+    <h2>O que isso acrescenta <em>na decisão de compra?</em></h2>
+    <p>É a pergunta que guia cada peça antes de ela entrar na pauta.</p>
+  </div>
+  <div class="grid3">
+    <div class="box"><div class="k">Teste rápido: faz sentido se</div><ul class="clean"><li>Dá vontade de ter um Toyota?</li><li>Faz sentido eu ir à concessionária tirar uma dúvida?</li><li>Me lembra de cuidar do meu Toyota?</li></ul></div>
+    <div class="box"><div class="k">Fica com a montadora</div><p class="txt">Emprego gerado, processo da fábrica e conquistas para a imprensa. A Toyota Brasil já fala disso; nós contamos o que muda para o cliente.</p></div>
+    <div class="box"><div class="k">Pode, com prudência</div><p class="txt">Meme sutil, "fato ou fake", brincadeira de texto em datas, cultura japonesa e temas do momento. O segredo é o timing.</p></div>
+    <div class="box"><div class="k">Capas de vídeo</div><p class="txt">Liberdade total para criar, desde que a capa desperte curiosidade.</p></div>
+  </div>
+
+  <div class="sec">
+    <div class="eyebrow">Calendário</div>
+    <h2>Dez peças para dezembro e janeiro, <em>na ordem de prioridade</em></h2>
+    <p>Todas valem para T-Drive e Quality. As marcadas com T-Service valem para as três páginas.</p>
+  </div>
+  <div class="tblw"><table>
+    <thead><tr><th>#</th><th>Peça</th><th>Formato</th><th>Quando</th></tr></thead>
+    <tbody id="calBody"></tbody>
+  </table></div>
+</section>
+
+<!-- ============ DESIGNER ============ -->
+<section class="pane" id="p-designer" hidden>
+  <div class="sec">
+    <div class="eyebrow">Para a designer</div>
+    <h2>Tudo o que você precisa <em>está neste link.</em></h2>
+    <p>Esta aba é o manual da nova identidade. Na aba Conteúdos, cada peça tem o briefing completo e a referência grande ao lado. O briefing diz o que a peça precisa comunicar; o como é seu.</p><div class="box" style="border-left:4px solid var(--red)"><p class="txt"><b>Tudo aqui é referência.</b> Medidas, fontes, cores e exemplos são sugestões da Dê para você usar como base. Fica a seu critério ver o que funciona melhor em cada peça.</p></div>
+  </div>
+
+  <div class="sec">
+    <div class="eyebrow">Identidade</div>
+    <h3 style="font-size:22px;font-weight:800;letter-spacing:-.02em">O feed vai para o claro</h3>
+    <p class="txt">O feed da Toyota vai para o claro, branco, limpo, como a Toyota Brasil e a Toyota global. A Dê quer que assim permaneça: moderno, despojado, com o descolado que hoje a gente perde para as chinesas. A ideia é o Design desenhar essa identidade e propor para ela.</p>
+  </div>
+  <div class="grid2">
+    <div class="refcard"><div class="im"><span class="who">Toyota global</span><img src="img/ref/toyota-global.webp" alt="Feed claro da Toyota global" loading="lazy"></div><div class="bd"><div class="k">Referência de feed</div><p class="txt">Fundo branco, foto real com muito respiro, o carro dentro de um momento. É o tom que a Dê imagina para a página.</p></div></div>
+    <div class="refcard"><div class="im"><span class="who">@lastshiro (Japa)</span><img src="img/ref/japa-reels.jpg" alt="Capas de Reels do Japa" loading="lazy"></div><div class="bd"><div class="k">Referência de capa e fonte</div><p class="q">"Bota movimento... Nossa marca é movimento."</p><p class="txt">Capas produzidas, texto por trás e pela frente, interagindo com a cena. A fonte das capas dele é a referência para capas e números (ver Fontes, abaixo).</p><p class="txt"><b>Não precisa ser em todas as capas.</b> O texto por trás e pela frente entra nas capas em que a cena ajuda; nas outras, uma capa limpa resolve bem.</p><span class="ts">Desirée, 01:19 da reunião</span></div></div>
+  </div>
+
+  <div class="sec">
+    <div class="eyebrow">Integração no feed</div>
+    <h3 style="font-size:22px;font-weight:800;letter-spacing:-.02em">Três posts que viram uma imagem só</h3>
+    <p class="txt">No perfil, as três fotos formam uma cena: o carro atravessa os três quadrados e o nome do modelo passa por cima. Uma ideia para o lançamento de um modelo (a Nova Hilux, quando chegar) ou na abertura de uma campanha.</p>
+  </div>
+  <div class="mock" style="margin-bottom:8px"><img src="img/ref/jeep-avenger-grid.png" alt="Lançamento do Jeep Avenger em três posts que formam uma imagem no feed" loading="lazy" style="width:100%;max-width:720px;display:block;margin:0 auto;border-radius:14px"><div class="dont" style="background:#f4f4f2;color:#151515"><b>Jeep Brasil, lançamento do Avenger.</b> Uma forma de fazer:<br>1. Uma foto horizontal do carro, cortada em três quadrados de 1080 x 1350, na mesma altura.<br>2. O nome do modelo grande, atravessando os três, integrado à cena e sem caixa.<br>3. Cada post funciona sozinho: o da esquerda e o da direita levam um detalhe e uma frase curta ("Muito mais tecnologia", "Muito mais segurança"); o do meio leva o carro.<br>4. Postar da direita para a esquerda, em sequência e no mesmo dia, para a imagem fechar no perfil.</div></div>
+
+  <div class="sec">
+    <div class="eyebrow">Fontes</div>
+    <h3 style="font-size:22px;font-weight:800;letter-spacing:-.02em">Sugestão de fonte: a da capa do Japa</h3>
+    <p class="txt">A sugestão é seguir a lógica das capas do Japa: a frase principal numa condensada pesada, em caixa alta, grande; os complementos numa letra pequena e larga. O contraste que a Dê pediu no lugar da caixa vem do tamanho e da cor (grafite e vermelho), e a pessoa ou o carro passa na frente do texto.</p>
+  </div>
+  <div class="grid2">
+    <div class="fontbox rec"><div class="k">Frases das artes · fonte do Japa</div><div class="jp" style="font-size:clamp(52px,7.5vw,76px)">Alguns presentes</div><div class="jp" style="font-size:clamp(52px,7.5vw,76px);color:var(--red)">atravessam gerações.</div><div class="jw" style="font-size:13px;letter-spacing:.3em;margin-top:6px">Toyota T-Drive</div><p class="mini"><b>Principal: Bebas Neue</b>, em caixa alta, grande.<br><b>Complemento: Archivo Expanded ExtraBold</b>, pequena, larga e espaçada.<br>As duas são as equivalentes no Google Fonts; se a designer tiver a fonte original da capa do Japa, pode usar a original.</p></div>
+    <div class="fontbox"><div class="k">Capas e números · fonte do Japa</div><div style="display:flex;align-items:flex-start;gap:10px"><span class="jp" style="font-size:clamp(70px,10vw,104px)">17,9</span><span class="jw" style="font-size:clamp(18px,2.4vw,24px);margin-top:12px">KM/L</span></div><p class="mini"><b>Na linha da capa do Japa ("167 KM/H", "MUNDO JEEP").</b> Número ou palavra grande numa condensada pesada em caixa alta; ao lado, uma legenda curta, pequena e larga. A pessoa ou o carro passa na frente do texto.<br>Equivalentes no Google Fonts: <b>Bebas Neue</b> (condensada) e <b>Archivo Expanded ExtraBold</b> (a pequena larga). Se a designer tiver a fonte original da capa dele, pode usar a original.</p></div>
+  </div>
+
+  <div class="sec">
+    <div class="eyebrow">Cores</div>
+    <div class="swatches">
+      <div class="sw"><i style="background:#ffffff;border-bottom:1px solid #eee"></i><div><b>Branco</b>#FFFFFF · base do feed</div></div>
+      <div class="sw"><i style="background:#f4f4f2"></i><div><b>Off-white</b>#F4F4F2 · fundos de estúdio</div></div>
+      <div class="sw"><i style="background:#151515"></i><div><b>Grafite</b>#151515 · texto</div></div>
+      <div class="sw"><i style="background:#eb0a1e"></i><div><b>Vermelho Toyota</b>#EB0A1E · pouco, como a linha que entra ou sai</div></div>
+      <div class="sw"><i style="background:linear-gradient(90deg,#0b0b0b 60%,#eb0a1e 60%)"></i><div><b>Só GR</b>preto + vermelho, peso alto</div></div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="eyebrow">Lettering integrado</div>
+    <h3 style="font-size:22px;font-weight:800;letter-spacing:-.02em">Antes e depois</h3>
+    <p class="txt">Esta é a arte que a Dê usou na reunião para mostrar o caminho novo. A informação pode ser a mesma; o que muda é o texto entrar na cena em vez de ficar numa caixa.</p>
+  </div>
+  <div class="grid2">
+    <div class="mock"><div class="art" style="background:#111"><img src="img/ref/yaris-quadrado.jpg" alt="Arte antiga do Yaris Cross com caixa de texto" style="width:100%;height:100%;object-fit:cover"></div><div class="dont"><b>Antes.</b> Texto dentro de uma caixa e fundo escuro, que destoa do feed claro que vamos seguir.</div></div>
+    <div class="mock" id="depoisMock"></div>
+  </div>
+
+  <div class="sec">
+    <div class="eyebrow">Como era · Como fica</div>
+  </div>
+  <div class="tblw"><table>
+    <thead><tr><th style="width:42%">Como era</th><th>Como fica</th></tr></thead>
+    <tbody>
+      <tr><td class="no">Texto em box, tarja ou caixa</td><td class="yes">Lettering integrado à imagem: por trás, pela frente, interagindo com o cenário. Contraste de peso (um negrito, um serifado) em vez de caixa</td></tr>
+      <tr><td class="no">Texto descritivo na imagem</td><td class="yes">Texto só se fizer o cliente abrir o post. Se não gera curiosidade, pode ir para a legenda</td></tr>
+      <tr><td class="no">Dizer o ranking ("é líder", "é o primeiro")</td><td class="yes">Traduzir o ranking em valor: valoriza na revenda, tem demanda, a rede está preparada, peça e manutenção previstas, atende do mato ao mar</td></tr>
+      <tr><td class="no">Carro, carro, carro o tempo todo</td><td class="yes">Momentos: viagem, trilha, praia, família, eventos da loja. O carro pode ficar em segundo plano</td></tr>
+      <tr><td class="no">O cliente olhando o carro de fora</td><td class="yes">O cliente dentro do carro. De fora ele só admira; de dentro ele é o dono</td></tr>
+      <tr><td class="no">Data comemorativa óbvia (criança com carrinho no Dia das Crianças)</td><td class="yes">Sutileza e inteligência: o bumerangue e o ioiô da Volvo, "desenhados para ir e voltar". A mensagem por trás é ir e voltar com segurança, sem precisar escrever isso</td></tr>
+      <tr><td class="no">Datas com arte de banco de imagem</td><td class="yes">Fachada real da nossa loja ambientada no tema, como as páginas de shopping fazem</td></tr>
+      <tr><td class="no">Letra pequena e muita informação</td><td class="yes">Letra proporcional para o cliente mais velho do Facebook: muitos donos de Toyota estão lá, usam o celular com fonte grande e não dão zoom. Como as artes também vão para o Facebook, vale pensar nele</td></tr>
+      <tr><td class="no">Rosto ou arte gerados por IA</td><td class="yes">Fotos reais: nossas fachadas, nossas entregas, takes do César, imagens oficiais Toyota</td></tr>
+    </tbody>
+  </table></div>
+
+  <div class="grid2">
+    <div class="box"><div class="k">Letra para 35+ (sugestão da Dê)</div><p class="txt" style="margin-bottom:8px">Pensada principalmente para o público do Facebook, onde estão os clientes mais velhos. São medidas de referência, não regra fixa.</p><ul class="clean"><li>Frase principal por volta de 80 px de altura numa arte de 1080 px de largura.</li><li>Texto de apoio a partir de uns 40 px. Se ficar menor que isso, vale considerar levar para a legenda.</li><li>Um teste que ajuda: ver a arte no celular a um braço de distância, sem zoom.</li></ul></div>
+    <div class="box"><div class="k">Formatos (base sugerida)</div><ul class="clean"><li>Feed e carrossel: 1080 x 1350 (4:5).</li><li>Stories e capa de Reels: 1080 x 1920 (9:16), com o texto dentro da área central 4:5 para não cortar no grid.</li><li>Logo da bandeira que publica em todas as lâminas.</li></ul></div>
+    <div class="box"><div class="k">Selo de 10 anos de garantia</div><p class="txt">Este é o único ponto que vem da Toyota, não da Dê: toda arte que fala da garantia de até 10 anos leva o selo oficial, com a nota legal legível, usando o arquivo original.</p></div>
+    <div class="box gr" style="border-color:#000"><div class="k" style="color:#ff5a66">Exceção GR</div><p class="txt" style="color:#eee">Linha GR é adrenalina e sangue quente: letra grossa, capa pesada, legenda quente fazem sentido ali, como na Gazoo Racing Brasil e nas collabs com influenciadores (Walking Brothers). O estilo segue o perfil, não uma regra única. GR só na T-Drive Alphaville.</p></div>
+    <div class="box"><div class="k">Narrativa por perfil</div><ul class="clean"><li><b>Aventureiro</b> vai para o 4x4.</li><li><b>Conservador</b> vai para o 4x2.</li><li><b>Executivo</b> vai para o sedã.</li><li><b>Trabalhador</b> usa a picape como bem de capital: ela gera dinheiro.</li></ul><p class="mini" style="margin-top:8px">São narrativas diferentes.</p></div>
+  </div>
+
+  <div class="sec">
+    <div class="eyebrow">3. Dados das bandeiras</div>
+    <p>Esses dados entram no fechamento das legendas e nos destaques. Horário, endereço e WhatsApp também são munição de venda.</p>
+  </div>
+  <div class="tblw"><table>
+    <thead><tr><th></th><th>Toyota T-Drive</th><th>Toyota Quality</th><th>T-Service Guarulhos</th></tr></thead>
+    <tbody>
+      <tr><th>Endereço</th><td><span class="pend">a confirmar</span> (Alphaville)</td><td>Guarulhos: Av. Aniello Pratici, 350.<br>São Miguel Paulista: Av. São Miguel, 8777</td><td>Av. Monteiro Lobato, 371, Guarulhos/SP</td></tr>
+      <tr><th>WhatsApp</th><td>(11) 99631-7500</td><td>(11) 98980-2271</td><td>(11) 96922-0010</td></tr>
+      <tr><th>Site</th><td>tdrive.com.br</td><td>novaquality.com.br</td><td><span class="pend">a confirmar</span></td></tr>
+      <tr><th>Observação</th><td>Linha GR só na unidade Alphaville</td><td></td><td>Pós-venda multimarcas. Toyota na garantia vai para Quality ou T-Drive</td></tr>
+    </tbody>
+  </table></div>
+  <div class="box"><div class="k">Fechamento padrão da legenda</div><p class="cap" style="margin-top:6px">📍 Visite a [BANDEIRA]: [ENDEREÇO]
+📲 Fale com a nossa equipe pelo WhatsApp: [WHATSAPP]
+Consulte condições.</p></div>
+
+  <div class="sec">
+    <div class="eyebrow">Antes de mandar para o grupo</div>
+    <h3 style="font-size:22px;font-weight:800;letter-spacing:-.02em">Checklist de aprovação</h3>
+    <p class="txt">Antes de mandar para o grupo, vale passar por estas perguntas.</p>
+  </div>
+  <div class="box"><ol class="clean" id="checklist"></ol></div>
+</section>
+
+<!-- ============ CONTEÚDOS ============ -->
+<section class="pane" id="p-conteudos" hidden>
+  <div class="sec">
+    <div class="eyebrow">4. Briefings de design</div>
+    <h2>As dez peças, <em>briefing por briefing.</em></h2>
+    <p>Cada peça segue a mesma ordem: objetivo, formato, ideia visual, texto na arte, legenda e o que evitar, com a referência ao lado.</p>
+  </div>
+  <div class="box sel"><label for="band"><b>Fechamento da legenda para:</b></label>
+    <select id="band"><option value="td">Toyota T-Drive</option><option value="ql">Toyota Quality</option><option value="ts">T-Service Guarulhos</option></select>
+    <span class="mini">As legendas abaixo trocam o fechamento sozinhas.</span>
+  </div>
+  <div class="list" id="listD"></div>
+</section>
+
+<!-- ============ ALTERAÇÕES ============ -->
+<section class="pane" id="p-alteracoes" hidden>
+  <div class="sec">
+    <div class="eyebrow">Pedido de alterações · 26.11</div>
+    <h2>As artes de 19/11, <em>pelo olhar da Dê.</em></h2>
+    <p>Seis artes para ajustar e duas propostas para repensar antes de montar. Cada uma traz a arte atual, o que pode melhorar, o que precisa comunicar, a sugestão para o Design e a legenda pronta. O que vale para todas está logo abaixo.</p>
+  </div>
+  <div class="grid3">
+    <div class="box"><div class="k">Feed claro</div><p class="txt">Sai o fundo preto com vermelho. Entra luz, branco, ar. O vermelho vira detalhe, não base.</p></div>
+    <div class="box"><div class="k">Texto integrado, sem tarja</div><p class="txt">Se precisa de texto, ele conversa com a imagem: atrás do carro, na parede, no asfalto. O contraste de peso faz o trabalho da tarja.</p></div>
+    <div class="box"><div class="k">Uma ideia por arte</div><p class="txt">Headline e no máximo uma linha de apoio. Parágrafo e ícones decorativos podem ir para a legenda. A exceção é o selo de 10 anos de garantia: quando a arte fala da garantia de 10 anos, ele fica na arte.</p></div>
+    <div class="box"><div class="k">Gente real</div><p class="txt">Gente real: nossos consultores, nossos mecânicos, takes do César, imagens oficiais Toyota.</p></div>
+    <div class="box"><div class="k">Letra para 35+</div><p class="txt">O cliente lê com fonte grande no celular e não dá zoom. Por isso, letra generosa e nada de rodapé miúdo.</p></div>
+    <div class="box"><div class="k">Selo de 10 anos: obrigatório</div><p class="txt">Toda arte que fala da garantia de até 10 anos leva o selo oficial, com a nota legal legível. Usar o arquivo oficial, sem recriar nem redesenhar.</p></div>
+  </div>
+  <p class="mini">As legendas do Corolla Deck e da fábrica trocam o fechamento pelo seletor de bandeira da aba Conteúdos. As demais já vêm com a bandeira certa.</p>
+  <div class="list" id="listA"></div>
+</section>
+
+<!-- ============ CÉSAR ============ -->
+<section class="pane" id="p-cesar" hidden>
+  <div class="sec">
+    <div class="eyebrow">5. Ideias de gravação</div>
+    <h2>Ideias para <em>gravar e reaproveitar.</em></h2>
+    <p>Sugestões que saíram da conversa com a Dê. Os vídeos que já existem (reviews, ações GR, pós-venda e entregas) também podem render peças novas com uma reedição e um gancho diferente. Fica a seu critério o que faz sentido.</p>
+  </div>
+  <div class="tblw"><table>
+    <thead><tr><th>#</th><th>Gravação</th><th>Formato</th><th>Uso</th></tr></thead>
+    <tbody id="calC"></tbody>
+  </table></div>
+  <div class="list" id="listC"></div>
+</section>
+
+<!-- ============ SOCIAL ============ -->
+<section class="pane" id="p-social" hidden>
+  <div class="sec">
+    <div class="eyebrow">6. Social</div>
+    <h2>Destaques, trinca fixada e bio: <em>o resumo do resumo.</em></h2>
+    <p>Quem chega na página precisa achar ali, em segundos, o que veio buscar.</p>
+  </div>
+  <div class="list" id="listS"></div>
+</section>
+
+<!-- ============ REFERÊNCIAS ============ -->
+<section class="pane" id="p-referencias" hidden>
+  <div class="sec">
+    <div class="eyebrow">Referências da Desirée</div>
+    <h2>Cada link, <em>com o que ela falou dele.</em></h2>
+    <p>Toque na etiqueta da peça para ir até ela.</p>
+  </div>
+  <div class="grid3" id="refGrid"></div>
+</section>
+
+<!-- ============ VALIDAÇÃO ============ -->
+<section class="pane" id="p-validacao" hidden>
+  <div class="sum" id="sum">
+    <div class="eyebrow" style="color:#ff6b78">Resumo da validação</div>
+    <h2>O que já foi aprovado</h2>
+    <div class="row">
+      <div class="n"><b id="nOk">0</b><span>aprovadas</span></div>
+      <div class="n"><b id="nAj">0</b><span>com ajuste</span></div>
+      <div class="n"><b id="nNo">0</b><span>ainda sem resposta</span></div>
+    </div>
+    <label for="geral" class="k" style="color:#c9c9c9">Observações gerais</label>
+    <textarea id="geral" placeholder="Algo que vale para todas as peças"></textarea>
+    <pre id="sumTxt"></pre>
+    <div class="acts"><button class="btn" id="copy">Copiar minha validação</button><span class="toast" id="toast"></span></div>
+    <p class="mini" style="color:#bdbdbd">As respostas ficam salvas neste aparelho. Copie e cole no WhatsApp do Lucas.</p>
+  </div>
+</section>
+
+<p class="credit" style="font-size:11px;color:var(--mute);margin:28px 0 8px">Som do motor no topo: Toyota Supra (A80), gravação de Fabio Rojas Pichardo, licença <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener" style="color:inherit">CC BY 3.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Toyota_Supra_(A80)_-_engine_and_exhaust_sound_(YouTube_YlRjnMnHRO4).opus" target="_blank" rel="noopener" style="color:inherit">Wikimedia Commons</a>. Usamos um trecho de 4 segundos.</p>
+</div></main>
+
+<script>
+(function(){
+const LS='toyota-briefing-v1';
+let S={};try{S=JSON.parse(localStorage.getItem(LS)||'{}')}catch(e){S={}}
+function save(){try{localStorage.setItem(LS,JSON.stringify(S))}catch(e){}}
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+/* ---------- referências ---------- */
+const REF={
+ natal:{nova:1,img:'natal-toyota.jpg',who:'Toyota global',url:'https://www.instagram.com/reel/DSpanp3DOQ3/',t:'Natal: o Papai Noel se deu um presente',q:'"This year, Santa gave himself a present." (Este ano, o Papai Noel se deu um presente.)',ts:'Enviada pelo Lucas como referência de Natal',d:'Cena 1: noite, neve, o Papai Noel de costas olhando o Toyota iluminado na vitrine da concessionária. Cena 2: o Toyota no lugar das renas, puxando o trenó. É a base do novo D1, como animação da designer.',vid:'natal-toyota.mp4',uses:['D1']},
+ pronto:{nova:1,img:'hilux-chile.jpg',who:'Toyota Chile',url:'https://www.instagram.com/reel/DYk9eRqSWST/',t:'Hilux "PRONTO": a energia do eletrificado',q:'"Pronto ⚡"',ts:'Enviada pelo Lucas como referência de conteúdo híbrido',vid:'hilux-pronto.mp4',d:'Hilux branca com um brilho elétrico azul contornando as rodas, logo Toyota grande e a palavra PRONTO fina e espaçada. O efeito de energia mostra que o carro é eletrificado sem precisar explicar.',uses:['D10']},
+ fj:{nova:1,img:'fj-indonesia.jpg',who:'Toyota Indonésia',url:'https://www.instagram.com/reel/DfZcx_IB8_S/',t:'Land Cruiser FJ: "o fim de semana está ligando"',q:'"Slide to answer, weekend is calling!"',ts:'Enviada pelo Lucas',d:'Tela de chamada de celular por cima da cena: "WEEKEND is calling" e o botão "deslize para atender".',vid:'fj-weekend.mp4',uses:['D4','D9']},
+ volvo:{img:'volvo-ioio.jpg',who:'Volvo Car Brasil',url:'https://www.instagram.com/reel/DekPFzjDAkm/',t:'Volvo: o ioiô foi desenhado para ir e voltar',q:'"O ioiô foi desenhado para ir e voltar. Assim como o Volvo."',ts:'Citada pela Dê como exemplo de sutileza',d:'O ioiô e o bumerangue foram desenhados para ir e voltar, assim como o Volvo. A mensagem é ir e voltar com segurança, contada por um objeto simples, sem precisar dizer. É a lógica do D2.',vid:'volvo-ioio.mp4',uses:['D2','Designer']},
+ hiluxid:{nova:1,img:'hilux-indonesia.jpg',who:'Toyota Indonésia',url:'https://www.instagram.com/reel/DacaHuTvMoh/',t:'Nova Hilux: "UNBEATABLE FORCE"',q:'"Feel the Unbeatable Force of The New Hilux!"',ts:'Enviada pelo Lucas',d:'O lettering gigante fica atrás da Hilux, que vem para cima da câmera; a linha inteira aparece embaixo. Lettering integrado do jeito que a Dê pede, e base para a revelação da Hilux que chega ano que vem.',uses:['C7','Designer']},
+ grid:{nova:1,img:'gr-indonesia.jpg',who:'Toyota Indonésia',url:'https://www.instagram.com/reel/Dbch011vPwg/',t:'GR: "WE ARE GR"',q:'"This is how we drive. This is why we are GR."',ts:'Enviada pelo Lucas',d:'Colagem em faixas diagonais com carros GR, pilotos e gente real, cortes rápidos e logo GR pesado. É o tom da exceção GR: adrenalina e sangue quente.',uses:['C3']},
+ matsuri:{nova:1,img:'matsuri-india.jpg',who:'Toyota Índia',url:'https://www.instagram.com/p/Df4dJ72iHQx/',t:'Toyota Japan Matsuri: cultura japonesa em evento',q:'"Festive vibes, Japanese culture and an unforgettable celebration."',ts:'Enviada pelo Lucas',d:'Evento da Toyota com cultura japonesa, anunciado com colagem de fotos inclinadas e lettering grande. Entra na regra "pode, com prudência": temas da cultura japonesa.',uses:['geral','C3']},
+ enfeite:{nova:1,img:'natal-enfeite.jpg',who:'Toyota global',url:'https://www.instagram.com/reel/DSr_XmbjX1a/',t:'Natal: os nossos carros viram enfeite da árvore',q:'"Driven to decorate for the holidays? Merry Christmas."',ts:'Escolhida para substituir o Reel que não abriu',d:'Sala com a árvore acesa e a câmera entra nos galhos: GR86, Camry e Land Cruiser pendurados como enfeites, girando entre as luzes. Sem texto, sem rosto, só a ideia. Sutileza e inteligência na data, e uma animação que a designer consegue fazer com os nossos modelos em PNG.',vid:'natal-decorate.mp4',uses:['D1','Designer']},
+ love:{nova:1,img:'creta-love.jpg',who:'Perfil de um dono de Hyundai Creta',url:'https://www.instagram.com/reel/DeKEMt6R6v2/',t:'"L❍VE": o logo do carro vira a letra O',q:'"Não é só um carro. É uma paixão sobre 4 rodas!"',ts:'Enviada pelo Lucas',d:'Concessionária à noite, luzes do teto acesas, o Creta parado no salão. A palavra LOVE aparece em serifada branca e o logo da grade ocupa o lugar do O. A câmera se aproxima devagar e o texto continua preso ao carro. Texto integrado à cena, uma palavra só, sem box. Base do D11.',vid:'creta-love.mp4',uses:['D11','Designer']},
+ fiat:{img:'fiat-estacoes.jpg',who:'Fiat',url:'https://www.instagram.com/p/DeRIwlJAHQu/',t:'Fiat: um dia de outono em cada folha',q:'"Dentro de um Fiat você consegue viver todas as estações... resumi a defesa da Fiat em um vídeo sem texto."',ts:'Desirée, 00:30 da reunião',d:'O carro andando por cenas, uma estação em cada uma, sem texto. É animação para a designer fazer, não gravação do César nem imagem de drone. Base para o verão (D4).',uses:['D4','Designer']},
+ byd:{img:'byd-verao.jpg',who:'BYD',url:'https://www.instagram.com/p/DZLJCMSjr0e/?img_index=3',t:'BYD: férias de verão em cards',q:'Cards de momentos de férias, sem texto.',ts:'Citada pela Dê, 00:36 da reunião',d:'O post de férias da BYD: cards de momentos (drink gelado, fruta, viagem) sem texto. É para a designer montar, não para o César.',uses:['D4','Designer']},
+ jorlan:{img:'jorlan-transito.jpg',who:'Honda Jorlan',url:'https://www.instagram.com/p/DeDormEjdIp/?img_index=2',t:'Honda Jorlan: data de trânsito sem dizer o óbvio',q:'"Sutil, sem falar."',ts:'Desirée, 00:40 a 00:43 da reunião',d:'O retrovisor mostra a câmera 360 sem anunciar a câmera. Mesma lógica do bumerangue da Volvo: sutileza e inteligência nas datas.',uses:['Designer']},
+ saga:{img:'saga-perfil.jpg',who:'Saga Toyota Goiás',url:'https://www.instagram.com/sagatoyotagoias/',t:'Grupo Saga: concessionária Toyota com editorias',q:'"Isso aqui rola de fazer com a nossa linha GR... Bota pro César."',ts:'Desirée, 00:43 a 00:45 da reunião',d:'Fila de espera do Corolla Deck, parcerias com shows sertanejos, memes, cenas dos eventos virando série. Modelo para a série GR e para as entregas.',uses:['C2','C3']},
+ pokemon:{img:'patio-pokemon.jpg',who:'Pátio Brasil Shopping',url:'https://www.instagram.com/p/Ddtg0n3DhDB/',t:'Pátio Brasil: fachada ambientada no tema',q:'"Fachada real ambientada no tema, como as páginas de shopping fazem."',ts:'Desirée, 00:45 da reunião',d:'O shopping usa a própria fachada em cada data (aqui, encontro Pokémon). Exemplo para a designer ambientar as fotos da nossa fachada nas datas.',uses:['Designer']},
+ lego:{img:'patio-lego.jpg',who:'Pátio Brasil Shopping',url:'https://www.instagram.com/p/DUEClbcE8Hn/',t:'Pátio Brasil: a fachada virou LEGO',q:'"É um estático... transformar a fachada em LEGO."',ts:'Desirée, 00:45 a 00:53 da reunião',d:'Um estático simples, com a fachada real transformada no tema do dia. Prova de que dá para ser criativo sem produção cara.',uses:['Designer']},
+ wicked:{img:'patio-wicked.jpg',who:'Pátio Brasil Shopping',url:'https://www.instagram.com/p/DRPgcQ_DjZX/',t:'Pátio Brasil: lançamento de filme na fachada',q:'"Lançamento de filme entra na fachada também."',ts:'Desirée, 00:45 a 00:53 da reunião',d:'Personagens de Wicked Parte II na fachada. Temas do momento entram, com prudência e no timing certo.',uses:['Designer']},
+ missao:{img:'patio-missao.jpg',who:'Pátio Brasil Shopping',url:'https://www.instagram.com/p/DJwQMCDoF_I/',t:'Pátio Brasil: animação boba em cima do estático',q:'"Uma animação boba em cima de um estático."',ts:'Desirée, 00:45 a 00:53 da reunião',d:'Missão Impossível: a arte é parada e só um elemento se mexe. É a animação leve do D1 (luzes acendendo, neve caindo) e do D9.',uses:['D9']},
+ corrida:{img:'patio-corrida.jpg',who:'Pátio Brasil Shopping',url:'https://www.instagram.com/p/DXuvcOQgUNC/',t:'Pátio Brasil: a transição da corrida',q:'"A transição... que o próprio César pode também usar."',ts:'Desirée, 00:45 a 00:53 da reunião',d:'Retirada de kit da Corrida 100% Você. A transição de câmera é a base da Revelação 3, 2, 1.',uses:['C7']},
+ verao:{img:'patio-verao.jpg',who:'Pátio Brasil Shopping',url:'https://www.instagram.com/p/C1KOBUDuFXq/',t:'Pátio Brasil: "Vem Verão" na fachada',q:'"Férias e verão também entram na fachada."',ts:'Desirée, 00:45 a 00:53 da reunião',d:'Lettering de verão integrado ao prédio, sem caixa. Serve de exemplo de lettering para a capa do D4 e para a fachada.',uses:['D4']},
+ jeep:{nova:1,img:'jeep-avenger-grid.png',who:'Jeep Brasil',url:'https://www.instagram.com/jeepdobrasil/',t:'Jeep Avenger: três posts que viram uma imagem',q:'"Chegou o novo Jeep Avenger."',ts:'Enviada pelo Lucas',d:'O carro atravessa três posts e o nome do modelo passa por cima. Cada post funciona sozinho e, juntos, fecham a cena no perfil. Para lançamento de modelo, como a Nova Hilux.',uses:['Designer']},
+ jlr:{nova:1,img:'jlr-ferias.png',who:'Autostar (Jaguar Land Rover)',url:'',t:'Autostar: férias que chamam para a revisão',q:'"Vai viajar neste feriado com seu Jaguar Land Rover?"',ts:'Enviada pelo Lucas como referência de pós-venda',d:'Porta-malas aberto de frente para a praia, malas e o cachorro esperando: o clima de viagem vira convite para a revisão preventiva. Pegar a ideia e a foto; o texto da arte é demais para o nosso padrão.',uses:['D9']},
+ halloween:{img:'tservice-halloween.jpg',who:'T Service Marília',url:'https://www.instagram.com/p/DfKAU9viimS/',t:'T Service Marília: Halloween de pós-venda',q:'"Luzes piscando, mancha estranha, barulho... aproveitar nas três páginas."',ts:'Desirée, 00:55 a 00:57 da reunião',d:'Carro na garagem escura com mancha de óleo no chão: o susto vira motivo para revisão. Base do D9, do C5 e do Halloween do ano que vem.',uses:['D9','C5']},
+ global:{img:'toyota-global.webp',who:'Toyota global (print)',url:'https://www.instagram.com/toyota/',t:'Toyota global: o feed claro',q:'"Ela já tem referência mais do que o suficiente para desenhar essa identidade."',ts:'Desirée, sobre as páginas de referência',d:'Branco, limpo, foto real com respiro, o carro dentro de momentos. É para onde o nosso feed vai.',uses:['Designer','S4']},
+ japa:{img:'japa-reels.jpg',who:'@lastshiro, Japa (print)',url:'https://www.instagram.com/lastshiro/',t:'Japa: capas produzidas e lettering',q:'"Bota movimento... Nossa marca é movimento."',ts:'Desirée, 01:19 da reunião',d:'Capas de Reels com texto por trás e pela frente, interagindo com a cena. Referência de capa e fonte, para usar nas capas em que encaixa, não em todas.',uses:['Designer','C4']},
+ quadrado:{img:'yaris-quadrado.jpg',who:'Nossa arte antiga (print)',url:'',t:'Antes: arte com caixa de texto',q:'A arte que a Dê usou para mostrar o caminho novo.',ts:'Desirée, 01:20 da reunião',d:'Yaris Cross 17,9 km/l: texto em caixa e fundo escuro. Ver o antes e depois na aba Designer.',uses:['Designer','D6']}
+};
+const big=d=>d.refs&&d.refs.length&&!d.mock;
+function d5cmp(){const r=(a,b,cut)=>'<div class="row"><div class="old'+(cut?' cut':'')+'">'+a+'</div><div class="new">'+b+'</div></div>';
+return '<div class="cmp"><div class="row head"><div>Como veio</div><div>Como fica</div></div>'+
+'<h4>Estático</h4>'+r('"O futuro da Toyota também é feito no Brasil!" + texto sobre investimento, pessoas, inovação, sustentabilidade','"O futuro da Toyota também é feito no Brasil." Só isso na arte. A explicação vai para a legenda.')+
+'<h4>Carrossel</h4>'+
+r('Capa: "Toyota acelera com a sua nova fábrica, mas você sabia que..."','Capa: "A Toyota acelerou. E isso muda mais para você do que parece."')+
+r('Um novo capítulo da indústria automotiva brasileira','Sai. Fala com a imprensa, não com o cliente.',1)+
+r('100 mil veículos por ano + 270 mil no Brasil (2 cards)','Um card: 100 mil por ano na nova fábrica, 270 mil no Brasil. Menos espera pelo seu Toyota.')+
+r('99,8% de automação na soldagem','Solda praticamente toda feita por robôs. Mais precisão, mais segurança.')+
+r('60% da engenharia desenvolvida no Brasil','Pensado para o nosso piso e o nosso asfalto, com o rigor japonês.')+
+r('1.700 empregos diretos','Sai. Emprego gerado não soma para quem vai comprar.',1)+
+r('R$ 11,5 bilhões de investimento','Sai. Esse dado fica com a montadora.',1)+
+r('"Feito para durar! Feito para o BRASIL!"','"Feito para durar." + selo de até 10 anos de garantia.')+
+'</div>'}
+function refArt(ids){return '<div class="rvrow'+(ids.length==1?' one':'')+'">'+ids.map(k=>{const r=REF[k];const media=r.vid?'<video src="video/'+r.vid+'" poster="img/ref/'+r.img+'" autoplay muted loop playsinline controls preload="metadata"></video>':'<img src="img/ref/'+r.img+'" alt="'+esc(r.t)+'" loading="lazy">';return '<figure class="rv'+(k=='quadrado'?' bad':'')+'">'+(k=='quadrado'?'<span class="tagbad">Antes</span>':'')+media+'<figcaption><b>'+esc(r.who)+'</b><span>'+esc(r.q)+'</span>'+(r.url?'<a href="'+r.url+'" target="_blank" rel="noopener">Abrir no Instagram ↗</a>':'')+'</figcaption></figure>'}).join('')+'</div>'}
+function refChips(ids){if(!ids||!ids.length)return '<p class="mini">Sem link específico; vale a regra geral da aba Designer.</p>';return '<div class="refs">'+ids.map(id=>{const r=REF[id];const inner='<img src="img/ref/'+r.img+'" alt="" loading="lazy"><span>'+esc(r.who)+'</span>';return r.url?'<a class="rf" href="'+r.url+'" target="_blank" rel="noopener">'+inner+'</a>':'<span class="rf">'+inner+'</span>'}).join('')+'</div>'}
+
+/* ---------- peças de arte (rascunhos) ---------- */
+const L=(w)=>'<div class="lg'+(w?' w':'')+'"><img src="img/logo-toyota.svg" alt="">T-DRIVE</div>';
+const T=(txt,pos)=>'<div class="tag" style="'+pos+'">'+txt+'</div>';
+const car=(f,st,extra)=>'<img class="car" src="img/car/'+f+'" alt="" style="'+st+'"'+(extra||'')+'>';
+const fr=(arr)=>'<div class="frames">'+arr.map((h,i)=>'<div>'+h+'<span class="fn">Card '+(i+1)+' de '+arr.length+'</span></div>').join('')+'</div>';
+const seal=(st,c)=>'<div class="seal" style="'+st+';border:.5cqw solid '+c+';color:'+c+'"><div style="font-size:1.75cqw;line-height:1.2">ATÉ<br><span style="font-size:5.4cqw;letter-spacing:0">10</span><br>ANOS DE<br>GARANTIA*</div></div>';
+
+function d1(){const v=(f,t,s)=>'<figure class="rv"><video src="video/'+f+'" autoplay muted loop playsinline controls preload="metadata"></video><figcaption><b>'+t+'</b><span>'+s+'</span></figcaption></figure>';
+return '<div class="rvrow">'+v('natal-toyota.mp4','Toyota global: o Papai Noel se deu um presente','Referência principal. Seguir as cenas e trocar pela nossa loja.')+v('fj-weekend.mp4','Land Cruiser FJ: o fim de semana está ligando','Outra referência de Natal enviada pelo Lucas.')+'</div>'}
+function d2(){return '<div class="art d2"><div class="bok"></div>'+car('corolla-cross.png','',' class="car bg-car"').replace('class="car" ','')+'<div class="floor"></div>'+car('yaris-cross-2.png','',' class="car toy"').replace('class="car" ','')+
+'<div class="abs" style="left:6cqw;top:11cqw;color:#2b1d14"><div class="b" style="font-size:10.6cqw">Alguns presentes</div><div class="s" style="font-size:13.4cqw;color:#b3101f;margin-top:.6cqw">atravessam gerações.</div></div>'+
+seal('right:6cqw;bottom:12cqw;width:21cqw;height:21cqw;background:rgba(255,255,255,.55)','#2b1d14')+
+T('Carrinho de brinquedo antigo, gasto, embaixo da árvore (foto real). Ao fundo, desfocado, um Toyota real na garagem.','right:4cqw;top:50cqw;max-width:40cqw')+L()+'<div class="foot" style="right:6cqw">*Consulte condições.</div></div>'}
+function d3(){const R=10,C=11;const g=Array.from({length:R},()=>Array(C).fill(''));
+const put=(w,r,c,dr,dc)=>{for(let i=0;i<w.length;i++)g[r+dr*i][c+dc*i]=w[i]};
+put('VIAGEM',0,0,0,1);put('CONQUISTA',2,1,0,1);put('LIBERDADE',4,0,0,1);put('SEGURANCA',6,2,0,1);put('ESTRADA',8,3,0,1);put('FAMILIA',0,10,1,0);put('PAZ',5,0,1,0);put('SAUDE',5,1,1,0);
+let seed=7;const rnd=()=>{seed=(seed*16807)%2147483647;return seed/2147483647};const AB='ABCDEFGHIJLMNOPRSTUVZ';
+let h='';for(let r=0;r<R;r++)for(let c=0;c<C;c++){h+='<span>'+(g[r][c]||AB[Math.floor(rnd()*AB.length)])+'</span>'}
+return '<div class="art d3">'+car('corolla-cross.png','',' class="car sil"').replace('class="car" ','')+'<div class="abs" style="left:7cqw;right:7cqw;top:6cqw"><div class="b" style="font-size:6.6cqw">As três primeiras palavras</div><div class="s" style="font-size:7.8cqw;color:#c40f22;margin-top:.6cqw">que você encontrar definem o seu 2027.</div></div><div class="grid">'+h+'</div>'+L()+T('Silhueta do Toyota ou painel do carro como moldura da grade.','right:4cqw;bottom:3cqw;max-width:40cqw')+'</div>'}
+function d4(){const m=(bg,tag,carimg,cst)=>'<div class="art" style="background:'+bg+'">'+(carimg?car(carimg,cst):'')+T(tag,'left:4cqw;top:4cqw')+L(true)+'</div>';
+return fr([
+'<div class="art" style="background:linear-gradient(180deg,#9fd4ec 0%,#cfeaf4 42%,#f3e4c6 70%,#e6cfa6 100%)"><div class="abs b" style="left:4cqw;top:16cqw;font-size:31cqw;color:#0f5f86;letter-spacing:-.06em">Verão</div>'+car('corolla-cross-2.png','width:100cqw;left:0;bottom:20cqw;z-index:2')+'<div class="abs s" style="right:6cqw;bottom:14cqw;font-size:13cqw;color:#0b3b55;z-index:3">se vive assim.</div>'+T('Única frase do carrossel. "Verão" passa por trás do carro, "se vive assim" pela frente.','left:4cqw;top:4cqw')+L()+'</div>',
+m('linear-gradient(160deg,#f7b267,#f4845f 70%,#f25c54)','Drink gelado, carro desfocado ao fundo. Sem texto.','yaris-cross.png','width:70cqw;right:-8cqw;bottom:14cqw;filter:blur(.4cqw);opacity:.85'),
+m('linear-gradient(180deg,#f2e3c6,#e3c99b)','Pé na areia ao lado do carro (C8). Sem texto.','sw4.png','width:80cqw;left:10cqw;bottom:22cqw'),
+'<div class="art"><img src="img/car/hilux.png" alt="" style="width:100%;height:100%;object-fit:cover">'+T('Prancha no rack, Hilux ou SW4 (aventura). Sem texto.','left:4cqw;top:4cqw')+L(true)+'</div>',
+m('linear-gradient(180deg,#7fc8e8 0%,#a8dcef 50%,#5c9e76 100%)','Estrada litorânea vista de cima. Sem texto.','corolla-cross.png','width:62cqw;left:20cqw;bottom:34cqw'),
+m('linear-gradient(180deg,#2d2a4a 0%,#c0567d 45%,#f6a35c 75%,#f9cf7a 100%)','Pôr do sol pelo vidro. Sem texto.','yaris-cross-2.png','width:86cqw;left:-6cqw;bottom:6cqw;filter:brightness(.55)')
+])}
+function d5(){const st='<div class="art" style="background:linear-gradient(180deg,#f5f6f7,#e7e9ec)"><div class="abs" style="inset:auto 0 0 0;height:62cqw;background:repeating-linear-gradient(90deg,#d9dde2 0 10cqw,#cfd4da 10cqw 11cqw)"></div>'+car('yaris-cross.png','width:86cqw;left:7cqw;bottom:12cqw')+'<div class="abs" style="left:6cqw;top:10cqw"><div class="b" style="font-size:11cqw">O futuro da Toyota</div><div class="s" style="font-size:13cqw;color:#c40f22;margin-top:.6cqw">também é feito<br>no Brasil.</div></div>'+T('Foto oficial da nova fábrica de Sorocaba (banco Toyota). A palavra Toyota aparece uma vez só.','right:4cqw;bottom:42cqw;max-width:46cqw')+L()+'</div>';
+const c=(inner,bg)=>'<div class="art" style="background:'+(bg||'#f6f6f4')+'">'+inner+L()+'</div>';
+return '<div class="lbl"><b>Estático</b></div><div style="max-width:300px">'+st+'</div><div class="lbl" style="margin-top:6px"><b>Carrossel</b></div>'+fr([
+c('<div class="abs" style="left:6cqw;top:12cqw"><div class="b" style="font-size:12cqw">A Toyota<br>acelerou.</div><div class="s" style="font-size:10cqw;margin-top:2cqw;color:#c40f22">E isso muda mais para você do que parece.</div></div>'+car('yaris-cross-2.png','width:110cqw;left:20cqw;bottom:8cqw')),
+c('<div class="abs jp" style="left:5cqw;top:11cqw;font-size:40cqw;color:#c40f22">100 mil</div><div class="abs s" style="left:6cqw;top:46cqw;font-size:9.5cqw">veículos por ano de capacidade na nova fábrica.</div><div class="abs jw" style="left:6cqw;right:6cqw;bottom:15cqw;font-size:3.6cqw;line-height:1.3">270 mil no Brasil:<br>menos espera pelo seu Toyota.</div>'),
+c('<div class="abs" style="left:6cqw;top:12cqw;right:6cqw"><div class="b" style="font-size:10cqw">Solda das carrocerias</div><div class="s" style="font-size:11cqw;color:#c40f22">praticamente toda feita por robôs.</div><div class="jw" style="font-size:3.6cqw;margin-top:5cqw;line-height:1.3">Mais precisão, menos erro humano, mais segurança.</div></div>'+T('Take oficial da linha de solda. Validar o índice exato antes de citar número.','left:6cqw;bottom:16cqw')),
+c('<div class="abs jw" style="left:6cqw;top:11cqw;font-size:4.4cqw;letter-spacing:.3em">Cerca de</div><div class="abs jp" style="left:5cqw;top:16cqw;font-size:46cqw;color:#c40f22">60%</div><div class="abs s" style="left:6cqw;right:6cqw;top:58cqw;font-size:8.4cqw">da engenharia de processos e equipamentos desenvolvida no Brasil.</div><div class="abs jw" style="left:6cqw;right:6cqw;bottom:15cqw;font-size:3.4cqw;line-height:1.3">Pensado para o nosso piso e o nosso asfalto, com o rigor japonês.</div>'),
+c(car('corolla-cross.png','width:96cqw;left:2cqw;bottom:16cqw')+'<div class="abs s" style="left:6cqw;top:12cqw;font-size:17cqw;line-height:.85">Feito<br>para durar.</div>'+seal('right:6cqw;top:12cqw;width:19cqw;height:19cqw','#151515')+'<div class="foot">*Consulte condições.</div>','#ffffff')
+])}
+function d6(){const c=(inner)=>'<div class="art" style="background:#ffffff">'+inner+L()+'</div>';
+return fr([
+c(car('yaris-cross-2.png','width:120cqw;left:-10cqw;bottom:6cqw')+'<div class="abs" style="left:6cqw;top:10cqw;right:6cqw"><div class="b" style="font-size:9.6cqw">O SUV mais escolhido do Brasil.</div><div class="s" style="font-size:10.4cqw;color:#c40f22;margin-top:2cqw">Mas o que isso muda na hora da compra?</div></div>'),
+c('<div class="abs s" style="left:6cqw;top:12cqw;font-size:18cqw;color:#c40f22">Valorização</div><div class="abs b" style="left:6cqw;right:8cqw;top:36cqw;font-size:7.6cqw;line-height:1.02">Carro desejado é carro que vale mais na hora da troca.</div>'+car('yaris-cross-2.png','width:100cqw;left:-42cqw;bottom:10cqw')),
+c('<div class="abs s" style="left:6cqw;top:12cqw;font-size:18cqw;color:#c40f22">Demanda</div><div class="abs b" style="left:6cqw;right:8cqw;top:36cqw;font-size:7cqw;line-height:1.02">Muita gente rodando significa rede preparada, peça disponível e atendimento ágil.</div>'+car('yaris-cross-2.png','width:100cqw;left:0;bottom:6cqw')),
+c('<div class="abs s" style="left:6cqw;top:12cqw;font-size:15cqw;color:#c40f22;line-height:.9">Manutenção prevista</div><div class="abs b" style="left:6cqw;right:8cqw;top:44cqw;font-size:7.6cqw;line-height:1.02">Você sabe o que vai fazer e quando.</div>'+car('yaris-cross-2.png','width:100cqw;left:42cqw;bottom:10cqw')),
+c('<div class="abs" style="left:6cqw;top:12cqw;right:6cqw"><div class="b" style="font-size:12cqw">Venha sentir</div><div class="s" style="font-size:12.5cqw;color:#c40f22">por que ele é o mais escolhido.</div></div>'+car('yaris-cross.png','width:104cqw;left:-2cqw;bottom:9cqw')+T('Convite ao test drive.','right:4cqw;bottom:4cqw'))
+])}
+function d6b(){const c=(inner)=>'<div class="art" style="background:#ffffff">'+inner+L()+'</div>';
+return fr([
+c(car('yaris-cross-2.png','width:120cqw;left:-10cqw;bottom:6cqw')+'<div class="abs" style="left:6cqw;top:10cqw;right:6cqw"><div class="b" style="font-size:9.6cqw">O SUV mais escolhido do Brasil.</div><div class="s" style="font-size:10.4cqw;color:#c40f22;margin-top:2cqw">Mas o que isso muda na sua vida?</div></div>'),
+c('<div class="abs" style="left:6cqw;top:10cqw;right:6cqw"><div class="b" style="font-size:8.6cqw">Quando muita gente escolhe o mesmo carro,</div><div class="s" style="font-size:10cqw;color:#c40f22;margin-top:1.5cqw">isso trabalha a seu favor.</div></div>'+car('yaris-cross.png','width:72cqw;left:-8cqw;bottom:8cqw')+car('yaris-cross-2.png','width:72cqw;left:36cqw;bottom:18cqw')+T('Vários Yaris Cross de cores diferentes no nosso pátio, vistos de cima.','left:4cqw;top:46cqw')),
+c('<div class="abs s" style="left:6cqw;top:12cqw;font-size:18cqw;color:#c40f22">Valorização</div><div class="abs b" style="left:6cqw;right:8cqw;top:36cqw;font-size:7.6cqw;line-height:1.02">Carro desejado vale mais na hora da troca.</div>'+car('yaris-cross-2.png','width:100cqw;left:-42cqw;bottom:10cqw')),
+c('<div class="abs s" style="left:6cqw;top:12cqw;font-size:16cqw;color:#c40f22">Rede pronta</div><div class="abs b" style="left:6cqw;right:8cqw;top:34cqw;font-size:7cqw;line-height:1.02">Muita gente rodando, rede pronta para atender.</div>'+car('yaris-cross-2.png','width:100cqw;left:0;bottom:6cqw')+T('Take do César: o Yaris no elevador da nossa oficina.','right:4cqw;top:58cqw;max-width:44cqw')),
+c('<div class="abs s" style="left:6cqw;top:12cqw;font-size:15cqw;color:#c40f22;line-height:.9">Manutenção prevista</div><div class="abs b" style="left:6cqw;right:8cqw;top:44cqw;font-size:7.6cqw;line-height:1.02">Você sabe o que vai fazer. E quando.</div>'+car('yaris-cross-2.png','width:100cqw;left:42cqw;bottom:10cqw')),
+c('<div class="abs jw" style="left:6cqw;top:10cqw;font-size:4.4cqw;letter-spacing:.3em">Até</div><div class="abs jp" style="left:5cqw;top:14cqw;font-size:52cqw;color:#c40f22">10</div><div class="abs s" style="left:42cqw;top:24cqw;font-size:11cqw">anos de<br>garantia.</div><div class="abs jw" style="left:6cqw;right:34cqw;top:62cqw;font-size:3.2cqw;line-height:1.35">Fazendo as revisões na rede Toyota, sem custo a mais.</div>'+seal('right:6cqw;top:56cqw;width:22cqw;height:22cqw;background:#fff','#151515')+car('yaris-cross-2.png','width:84cqw;left:8cqw;bottom:10cqw')+T('Selo oficial de 10 anos obrigatório. Nota legal legível no rodapé.','right:4cqw;top:4cqw;max-width:44cqw')),
+c('<div class="abs" style="left:6cqw;top:12cqw;right:6cqw"><div class="b" style="font-size:12cqw">Agora sinta</div><div class="s" style="font-size:12.5cqw;color:#c40f22">por que ele é o mais escolhido.</div></div>'+car('yaris-cross.png','width:104cqw;left:-2cqw;bottom:9cqw')+T('Vista do banco do motorista, mãos no volante.','right:4cqw;bottom:4cqw'))
+])}
+function d7(){const z=(sz,pos,bg)=>'<div class="art" style="background:'+(bg||'#eceef0')+' url(img/car/corolla-cross.png) no-repeat;background-size:'+sz+';background-position:'+pos+'">';
+return fr([
+z('340%','40% 21%','#f3f4f6')+'<div class="abs" style="left:6cqw;top:8cqw;right:6cqw;z-index:3"><div class="b" style="font-size:9.4cqw">Você conhece o Corolla Cross.</div><div class="s" style="font-size:12cqw;color:#c40f22;margin-top:1cqw">Agora veja por outro ângulo.</div></div>'+T('Close real com luz bonita. Texto só nesta capa.','left:4cqw;bottom:14cqw')+L()+'</div>',
+z('380%','51% 96%')+T('Close: a roda.','left:4cqw;top:4cqw')+L()+'</div>',
+z('300%','66% 19%')+T('Close: a linha lateral.','left:4cqw;top:4cqw')+L()+'</div>',
+z('360%','90% 32%')+T('Close: a lanterna.','left:4cqw;top:4cqw')+L()+'</div>',
+'<div class="art" style="background:radial-gradient(circle at 50% 60%,#ffffff,#e4e7ea)">'+car('corolla-cross.png','width:96cqw;left:2cqw;top:38cqw')+T('Último card: o carro inteiro.','left:4cqw;top:4cqw')+L()+'</div>'
+])}
+function d8(){return '<div class="art" style="background:linear-gradient(180deg,#f1ece4 0%,#e9e1d4 60%,#d9cdb9 100%)">'+car('corolla-cross-2.png','width:104cqw;left:-2cqw;bottom:10cqw')+
+'<div class="abs" style="left:6cqw;right:6cqw;top:9cqw"><div style="color:#c79a1e;font-size:4.2cqw;letter-spacing:.3cqw">★★★★★</div><div class="s" style="font-size:10.6cqw;margin-top:2cqw;color:#1d1d1d">"[o trecho mais forte do comentário do cliente]"</div><div class="b" style="font-size:4.2cqw;letter-spacing:0;margin-top:3cqw">[Nome do cliente], no Google</div></div>'+
+T('Foto real da entrega (C2) com o comentário do Google integrado à imagem, como lettering. Nunca print colado em box.','right:4cqw;bottom:14cqw;max-width:52cqw')+L()+'</div>'}
+function d9(){return '<div class="art" style="background:radial-gradient(circle at 50% 75%,#262a31 0,#0d0e11 70%);color:#fff">'+
+'<div class="abs" style="left:50%;top:64cqw;transform:translateX(-50%);width:52cqw;height:52cqw;border-radius:50%;border:1.2cqw solid #2f343c;box-shadow:inset 0 0 6cqw rgba(0,0,0,.8)"><div class="blink" style="position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:15cqw;height:15cqw;border-radius:50%;background:#ffb000;color:#1a1200;display:grid;place-items:center;font-weight:900;font-size:9cqw;box-shadow:0 0 8cqw 2cqw rgba(255,176,0,.55)">!</div></div>'+
+'<div class="abs" style="left:6cqw;right:6cqw;top:10cqw"><div class="b" style="font-size:9.4cqw">Sinais que o seu carro dá antes da viagem.</div><div class="s" style="font-size:11cqw;color:#ffb547;margin-top:2cqw">E que você não deveria ignorar.</div></div>'+
+T('Takes de pós-venda do César (C5): luz do painel piscando, zoom em pneu, freio, óleo. A tela se move revelando o item.','left:4cqw;bottom:13cqw;max-width:54cqw')+L(true).replace('T-DRIVE','T-SERVICE')+'</div>'}
+function d11(){return '<div class="art" style="background:radial-gradient(120% 70% at 50% 20%,#4a3f35 0,#1d1a17 55%,#0b0a09 100%);color:#fff">'+
+'<div class="abs" style="left:0;right:0;top:4cqw;height:30cqw;background:radial-gradient(2cqw 1cqw at 20% 40%,#fff6dc,transparent),radial-gradient(2cqw 1cqw at 48% 30%,#fff6dc,transparent),radial-gradient(2cqw 1cqw at 78% 45%,#fff6dc,transparent)"></div>'+
+car('corolla-cross-2.png','width:120cqw;left:-10cqw;bottom:16cqw;filter:brightness(.62) contrast(1.1)')+
+'<div class="abs" style="left:0;right:0;top:50cqw;display:flex;justify-content:center;align-items:center;gap:1.4cqw;z-index:3;font-family:Georgia,\'Times New Roman\',serif;font-size:20cqw;line-height:1;letter-spacing:.02em;text-shadow:0 .6cqw 2cqw rgba(0,0,0,.5)">AM<img src="img/logo-toyota-branco.svg" alt="O" style="width:17cqw;height:auto;filter:drop-shadow(0 0 2cqw rgba(255,255,255,.55))">R</div>'+
+T('Salão vazio à noite, câmera chegando devagar na grade. O logo do carro ocupa o O.','left:4cqw;bottom:4cqw;max-width:56cqw')+L(true)+'</div>'}
+function d10(){const myth=(m)=>'<div class="art" style="background:#f6f6f4">'+car('corolla-cross.png','width:100cqw;left:0;bottom:8cqw',' class="car volt"').replace('class="car" ','')+'<div class="abs s" style="left:6cqw;right:6cqw;top:10cqw;font-size:11cqw">"'+m+'"</div><div class="abs b" style="right:7cqw;top:50cqw;font-size:11cqw;letter-spacing:.04em;color:#c40f22;border:1cqw solid #c40f22;border-radius:2cqw;padding:1cqw 3cqw;transform:rotate(-9deg);background:rgba(255,255,255,.7)">FAKE</div>'+T('Resposta a conferir no site oficial da Toyota. Explicação curta embaixo.','left:4cqw;bottom:14cqw;max-width:50cqw')+L()+'</div>';
+return fr([
+'<div class="art" style="background:#ffffff">'+car('corolla-cross.png','width:104cqw;left:-2cqw;bottom:6cqw',' class="car volt"').replace('class="car" ','')+'<div class="abs" style="left:6cqw;top:10cqw"><div class="b" style="font-size:13cqw">Fato ou fake:</div><div class="s" style="font-size:22cqw;color:#c40f22;line-height:.85">híbrido.</div></div>'+L()+'</div>',
+myth('Híbrido precisa de tomada.'),myth('A bateria acaba rápido.'),myth('Manutenção de híbrido é cara.'),myth('Híbrido não roda com etanol.')
+])}
+function depois(){return '<div class="art" style="background:linear-gradient(180deg,#ffffff,#eef1f3)"><div class="abs jw" style="left:7cqw;top:15cqw;font-size:3.4cqw;letter-spacing:.3em;color:#c40f22">Yaris Cross</div><div class="abs jp" style="left:5cqw;top:20cqw;font-size:46cqw;color:#151515">17,9</div><div class="abs jw" style="left:66cqw;top:24cqw;font-size:7cqw;color:#151515">KM/L</div>'+car('yaris-cross-2.png','width:112cqw;left:-6cqw;top:50cqw;z-index:2')+'<div class="abs jw" style="left:7cqw;bottom:15cqw;font-size:4.6cqw;letter-spacing:.32em;z-index:3">Na cidade</div>'+T('Número da arte antiga: conferir no site Toyota com modelo e versão antes de reutilizar.','left:4cqw;top:4cqw')+L()+'</div><div class="warn" style="background:#e5f4ec;color:#0f5a34"><b>Depois (rascunho), na fonte da capa do Japa.</b> Número enorme em condensada pesada, "KM/L" pequeno e largo ao lado, como o "167 KM/H" dele. O carro passa na frente do número, como ele fica na frente do "MUNDO JEEP". Sem caixa, fundo claro.</div>'}
+
+/* ---------- dados das peças ---------- */
+const D=[
+{id:'D1',t:'Natal: o Papai Noel se deu um presente',fmt:'Animação da designer',q:'1ª semana de dezembro',art:d1,
+ soma:'A loja dele, perto dele, em clima de Natal.',
+ ideia:'Seguir o vídeo da Toyota global, com a nossa loja.\nCena 1: noite, neve caindo, o Papai Noel de costas olhando o Toyota iluminado na vitrine da nossa fachada.\nCena 2: o Toyota (SW4 ou Hilux) no lugar das renas, puxando o trenó.\nCena 3: Feliz Natal com a logo da bandeira.\nAnimação feita pela designer sobre as fotos da fachada que já vieram no briefing. Não precisa gravar nem fotografar.\nOutra ideia, mais simples (segundo vídeo ao lado): os nossos modelos como enfeites pendurados na árvore, girando entre as luzes, sem texto. Pode virar um Reel curto ou um estático animado.',
+ texto:'"Este ano, o Papai Noel se deu um presente."',
+ leg:'🎅 Este ano, o Papai Noel se deu um presente. E o seu, já está escolhido? Venha viver o Natal com a gente e conhecer o Toyota que vai fazer parte das próximas histórias da sua família.',
+ nao:'Papai Noel genérico de banco de imagem, rosto de IA, arte sem a nossa loja.',refs:['natal','enfeite']},
+{id:'D2',t:'O presente que atravessa gerações',fmt:'Estático',q:'Semana do Natal',art:d2,
+ soma:'Durabilidade e revenda, ditas com sutileza. Mesma lógica do ioiô da Volvo.',
+ ideia:'Um carrinho de brinquedo antigo, gasto de tanto brincar, embaixo da árvore. Ao fundo, desfocado, um Toyota real na garagem. Foto limpa, clara, sem box.',
+ texto:'"Alguns presentes atravessam gerações." Selo de até 10 anos de garantia, pequeno, no canto.',
+ leg:'🎁 Alguns presentes atravessam gerações. Um Toyota é feito para durar, com até 10 anos de garantia e valor de revenda que acompanha a sua família por muito tempo.',refs:['volvo']},
+{id:'D3',t:'Caça-palavras de Ano Novo',fmt:'Estático de engajamento',q:'26 a 31 de dezembro',art:d3,
+ soma:'Engajamento leve, que para o feed e gera comentário.',
+ ideia:'Grade de letras sobre fundo claro, com a silhueta de um Toyota ou o painel do carro como moldura.\nPalavras escondidas: Viagem, Família, Estrada, Conquista, Liberdade, Segurança, Paz, Saúde.\nLetra grande, legível para 35+ sem zoom.',
+ texto:'"As três primeiras palavras que você encontrar definem o seu 2027."',
+ leg:'✨ Quais foram as suas três primeiras? Conta aqui nos comentários. Que 2027 venha cheio de estrada boa.',refs:[]},
+{id:'D4',t:'Verão: momentos',fmt:'Carrossel sem texto',q:'Dezembro e janeiro',art:d4,
+ soma:'Ele se enxerga vivendo as férias com o carro.',
+ ideia:'5 a 6 cards, cada um um momento: drink gelado, pé na areia, prancha no rack, estrada litorânea, piscina, pôr do sol. O Toyota aparece em todos, às vezes em segundo plano. Paleta de verão equilibrada com o feed claro.\nModelos: Corolla Cross, Yaris Cross, SW4 ou Hilux, conforme o momento (família, casal, aventura).\nImagens: takes do César (C8) ou banco oficial Toyota. Sem rosto de IA.',
+ texto:'Só na capa: "Verão se vive assim."',
+ leg:'☀️ Férias de verdade começam na estrada. Venha fazer um test drive e se imaginar nesse verão.',refs:['byd','fiat','verao']},
+{id:'D5',wide:true,t:'Nova fábrica de Sorocaba, visão de concessionária',fmt:'Estático + carrossel',q:'Assim que aprovado',art:d5cmp,mock:true,
+ soma:'A informação é a mesma da peça anterior; muda quem fala e para quem.',
+ leg:'🏭 Um novo capítulo começou em Sorocaba. Mais capacidade de produção, processos com altíssimo índice de automação e o padrão de qualidade Toyota. Da fábrica direto para as ruas e para as suas próximas histórias.',
+ nao:'Empregos gerados, investimento em reais, "engenharia brasileira" como manchete, a palavra Toyota repetida na arte.',refs:[]},
+{id:'D6',t:'Yaris Cross: o que a liderança muda para você',fmt:'Carrossel',q:'Dezembro',art:d6b,mock:true,wide:true,
+ soma:'Encerra o assunto liderança. Depois dela, não se repete "é líder" no feed.',
+ ideia:'Card 1, capa: "O SUV mais escolhido do Brasil. Mas o que isso muda na hora da compra"\nCard 2, valorização: carro desejado é carro que vale mais na hora da troca.\nCard 3, demanda: muita gente rodando significa rede preparada, peça disponível e atendimento ágil.\nCard 4, manutenção prevista: você sabe o que vai fazer e quando.\nCard 5, fechamento: "Venha sentir por que ele é o mais escolhido." Convite ao test drive.',
+ leg:'👑 Só em outubro, 4.288 pessoas escolheram o Yaris Cross no varejo.\n\nE isso conta a seu favor. Carro procurado vale mais na hora da troca. Tem rede pronta para atender e peça disponível. A manutenção tem data e itens definidos. E, com as revisões feitas na rede Toyota, a garantia chega a até 10 anos.',cta:'Faça um test drive na {n} e descubra por quê',after:'Fonte: Fenabrave, varejo, outubro de 2026. Garantia: programa Toyota 10, até 10 anos ou 200 mil km para veículos fabricados a partir de 2020, com as revisões programadas realizadas na rede Toyota.',nao:'Repetir "líder" fora da capa. Número de valorização sem fonte. Garantia sem o selo oficial.',refs:['quadrado']},
+{id:'D7',wide:true,t:'Corolla Cross nos detalhes',fmt:'Carrossel de desejo',q:'Dezembro',art:d7,
+ soma:'Desejo: a silhueta, a pontinha do farol, a roda.',
+ ideia:'Carrossel só de closes: a silhueta, a pontinha do farol, a roda. Luz bonita, fundo limpo. Último card com o carro inteiro.',
+ texto:'Só na capa: "Você conhece o Corolla Cross. Agora veja por outro ângulo."',
+ leg:'👀 Cada detalhe pensado para quem não abre mão de presença. Venha ver de perto.',refs:[]},
+{id:'D8',t:'Prova social: a voz de quem comprou',fmt:'Editoria fixa, semanal',q:'A partir de dezembro',art:d8,
+ soma:'Confiança. É outra pessoa dizendo que vale a pena, não a loja.',
+ ideia:'Foto real da entrega do carro com o comentário do cliente no Google Meu Negócio integrado à imagem, como balão ou lettering, nunca como print colado em box. Estrelas discretas.\nFotos: entregas do César (C2).',
+ texto:'O trecho mais forte do comentário, curto.',
+ leg:'🤝 Nada fala mais alto do que a experiência de quem já é cliente. Obrigado, [nome], pela confiança.',refs:['saga']},
+{id:'D9',t:'Férias: antes de pegar a estrada',fmt:'Carrossel ou estático animado',q:'Antes das férias (dezembro e janeiro)',tsv:true,art:d9,
+ soma:'Dicas e cuidados para viajar tranquilo, e um motivo concreto para fazer a revisão preventiva.',
+ ideia:'Mesma linha da Autostar: o clima de férias na foto (porta-malas aberto, malas, estrada ou praia) e o Toyota pronto para ir. Uma dica por card:\n1. Capa: o Toyota carregado para a viagem.\n2. Pneus e estepe: calibragem e desgaste.\n3. Freios.\n4. Óleo e fluidos.\n5. Faróis e luzes do painel.\n6. Fechamento: revisão preventiva antes de viajar, com o chamado para agendar.\nNos cards de dica, takes de pós-venda do César com animação leve: luz do painel piscando, zoom no pneu, no freio, no óleo. É isso que deixa o conteúdo premium.\nVale para as três páginas (T-Drive, Quality e T-Service).',
+ texto:'Capa: "Vai viajar nas férias? Seu Toyota também precisa estar pronto." Nos cards, só o nome do item e uma dica curta.',
+ leg:'🧳 Antes de pegar a estrada, deixe o seu Toyota com quem entende dele. Faça a revisão preventiva e viaje tranquilo. Agende a sua com rapidez e facilidade.',
+ nao:'Copiar o excesso de texto da Autostar (título, dois parágrafos e telefone na arte). Aqui a explicação vai para a legenda. Sem box em cima da foto.',refs:['jlr','halloween','missao']},
+{id:'D10',t:'Fato ou fake: híbrido',fmt:'Carrossel',q:'Janeiro',art:d10,
+ soma:'Derruba a objeção que trava a compra do híbrido.',
+ ideia:'Cada card um mito, com o selo FATO ou FAKE integrado ao cenário, não em box.\nCard 1, capa: "Fato ou fake: híbrido."\nCards 2 a 5, um mito por card: "Híbrido precisa de tomada." "A bateria acaba rápido." "Manutenção de híbrido é cara." "Híbrido não roda com etanol."\nTom sóbrio, sem provocar concorrente.',
+ leg:'Curta, convidando para o test drive do híbrido flex.',refs:['pronto']},
+{id:'D11',t:'AM❍R: o logo Toyota vira a letra O',fmt:'Reels curto (César grava, designer anima o texto)',q:'Dezembro (bom para a semana do Natal)',art:d11,
+ soma:'Desejo e carinho pela marca, contado por uma palavra só. É a nossa loja que aparece, à noite, bonita.',
+ ideia:'Na linha do Reel do Creta: o salão da loja à noite, só com as luzes do teto acesas e o carro com os faróis ligados.\nO César grava a câmera se aproximando devagar da frente do carro, na altura da grade (Corolla Cross, Yaris Cross ou Hilux).\nA designer coloca a palavra AMOR em serifada branca, com o logo Toyota da grade ocupando o lugar do O. O texto acompanha o movimento da câmera, preso ao carro.\nFinal: logo da bandeira pequena no canto.\nVariações: ORGULHO, NOVO e GOSTO também têm O e funcionam do mesmo jeito.',
+ texto:'Só a palavra "AMOR", com o logo Toyota no lugar do O.',
+ leg:'❤️ Tem carro que a gente usa. E tem carro que a gente ama. Venha conhecer o seu de perto.',
+ nao:'Explicar a ideia na arte, frase longa, box. Gravar de dia com o salão cheio: o clima é o salão vazio à noite.',refs:['love']}
+];
+
+const C=[
+{id:'C1',t:'Você no banco do motorista',fmt:'Reels POV',uso:'Test drive, desejo',
+ obj:'Colocar quem assiste dentro do carro. De fora ele é espectador; de dentro ele é o dono. Por isso a ideia é gravar dos dois lados, de fora e de dentro do carro, e unir os dois na edição.',
+ takes:['Fora: a pessoa chegando no carro e abrindo a porta','Dentro: a mão na porta e o ajuste do banco','Dentro: botão de partida em silêncio (híbrido) e mãos no volante','Fora: o carro saindo e passando pela câmera','Dentro: a estrada pelo para-brisa','Fora e dentro: a chegada ao destino (serra, praia, sítio)'],
+ mais:[['Edição','Alternar os takes de fora e de dentro. Fora: ele vê o carro. Dentro: ele dirige o carro. Termina dentro, do ponto de vista de quem dirige.'],['Som','Ambiente forte, quase sem locução.'],['Modelos','Sugestão: começar pelo Corolla Cross híbrido e pela Hilux.'],['Texto','No máximo uma frase no início, integrada à cena. Exemplo: "Agora o volante é seu."'],['CTA na legenda','Agendar test drive.']],refs:[]},
+{id:'C2',t:'Entregas que viram celebração',fmt:'Reels curto + fotos',uso:'Prova social (D8)',
+ obj:'Prova social com emoção. Alimenta a editoria fixa D8.',
+ takes:['Carro coberto','O cliente chegando','A revelação','A chave na mão','A família entrando','A primeira saída da loja','Foto posada final para o Design'],
+ mais:[['Cuidado','Autorização de imagem assinada. Clima de celebração e respeito, nada de exagero.']],refs:['saga']},
+{id:'C3',t:'Linha GR em ação',fmt:'Reels de banco + novas ações',uso:'T-Drive Alphaville',
+ obj:'Uma ideia é usar as cenas das ações que já fizemos na loja e transformar em editoria, como o Grupo Saga faz com as ações deles.',
+ mais:[['Estilo','Aqui dá para pesar mais: cortes rápidos, letra grossa, legenda quente, som alto.'],['Referências','Gazoo Racing Brasil, Walking Brothers, o grafite no carro do nosso GR.'],['Onde','Só T-Drive Alphaville, única unidade com GR.']],refs:['grid','saga','matsuri']},
+{id:'C4',t:'Reviews com gancho',fmt:'Recortes de reviews existentes',uso:'Todos os modelos',
+ obj:'Os reviews de cada modelo que já existem podem virar recortes curtos.',
+ mais:[['Como','Cada recorte com um gancho de curiosidade nos primeiros 2 segundos.'],['Exemplos','"Você conhece o Corolla Cross? Agora veja por outro ângulo." "O detalhe do Yaris Cross que pouca gente percebe."'],['Capa','Frame forte do próprio vídeo ou capa produzida, com lettering integrado. Sem letra pisada nem box.']],refs:['japa','quadrado']},
+{id:'C5',t:'O consultor explica (pós-venda)',fmt:'Reels com mecânico',uso:'Pós-venda, três páginas',
+ obj:'Entregar valor para quem já tem carro, porque quando o carro dele precisar, ele vem para cá. Serve para Quality, T-Drive e T-Service.',
+ ref:'Mecânico da Hyundai explicando o amortecedor.',
+ takes:['O que a gente checa antes da viagem de férias','Sinais do carro que você não deve ignorar','Por que usar peça genuína','Como funciona a revisão do híbrido'],takesK:'Pautas',
+ mais:[['Edição','Grafismos simples que piscam ou dão zoom no item explicado (alimenta D9).'],['Cuidado','Informação técnica conferida no manual e no site Toyota. Não prometer o que a loja não faz.']],refs:['halloween']},
+{id:'C6',t:'Motivos para escolher',fmt:'Reels com vendedor',uso:'Argumentação de venda',
+ obj:'Argumentação de concessionária para o cliente, como a vendedora dos "5 motivos para escolher".',
+ mais:[['Formato','Consultor da nossa loja, enquadramento limpo, 3 a 5 motivos ligados a valor (revenda, economia do híbrido, garantia, manutenção prevista), um por corte.'],['Tom','O vendedor Toyota respeita, não é afobado e não sufoca.']],refs:[]},
+{id:'C7',t:'Revelação 3, 2, 1',fmt:'Reels com transição',uso:'Ano Novo, entregas',
+ obj:'Transição de impacto, como a referência em que a câmera tampa o carro e revela a Hilux na nossa loja.',
+ mais:[['Uso','Virada de ano (3, 2, 1 e o carro revelado com fogos) e entregas especiais.'],['Extra','Os efeitos da produção da Volks no México (carro no guincho, câmera dentro e fora simulando estrada) dão para replicar com os nossos takes. A ferramenta Higgsfield está em avaliação para animações mais avançadas.']],refs:['corrida','hiluxid']},
+{id:'C8',t:'Verão na estrada',fmt:'Fotos + takes',uso:'Base para D4',
+ obj:'Fotos e takes de momentos para o carrossel D4.',
+ takes:['Prancha no rack','Cooler no porta-malas','Estrada litorânea','Pé na areia ao lado do carro','Pôr do sol pelo vidro'],
+ mais:[['Pessoas','Pessoas reais, de costas ou em detalhe, no lugar de rosto de IA.']],refs:[]}
+];
+
+const story=(bg,inner)=>'<div class="art st9" style="background:'+bg+'">'+inner+'</div>';
+const SD=[['Revelação','"Corolla Deck. A picape da família Corolla."'],['','Dirigibilidade e estabilidade de SUV.'],['','Conforto e espaço na segunda fileira.'],['','Design moderno, robusto e sofisticado.'],['','Caçamba funcional, com tampa traseira assistida.'],['','Tecnologia híbrida flex Toyota.'],['','"Chega em 2027."']];
+function deck(){return '<div class="frames" style="grid-auto-columns:min(46%,170px)">'+SD.map((s,i)=>'<div>'+story(i==6?'#151515':'#f6f6f4','<div class="abs" style="left:7cqw;right:7cqw;top:14cqw"><div class="'+(i==0||i==6?'s':'b')+'" style="font-size:'+(i==0||i==6?'14cqw':'9cqw')+';line-height:1;color:'+(i==6?'#fff':'#151515')+'">'+esc(s[1].replace(/"/g,''))+'</div></div>'+(i==6?'<div class="abs" style="left:50%;bottom:30cqw;transform:translateX(-50%);background:#fff;color:#151515;border-radius:3cqw;padding:3cqw 5cqw;font-weight:800;font-size:5.4cqw;white-space:nowrap">🔗 Quero saber primeiro</div>':'<div class="tag" style="left:5cqw;bottom:8cqw">Imagem oficial Toyota</div>'))+'<span class="fn">Story '+(i+1)+'</span></div>').join('')+'</div>'}
+
+const SOC=[
+{id:'S1',t:'Destaques',sub:'Remover Etios, criar Corolla Deck, conferir lojas e horários',body:'<div class="f"><div class="k">O que fazer</div><ul class="clean"><li>Remover o destaque do Etios, que saiu de linha. Conferir se há outro modelo fora de linha.</li><li>Criar o destaque Corolla Deck, com capa no padrão visual claro dos demais.</li><li>Conferir Nossas Lojas, Pós-vendas e horários de cada unidade.</li></ul></div>'},
+{id:'S2',t:'Conteúdo do destaque Corolla Deck',sub:'Sequência de 7 stories',body:'<div class="f"><p class="txt">Usar só as imagens oficiais da Toyota e o que a montadora já comunicou, sem interpretações.</p></div>'+'DECK'+'<div class="warn">A Toyota prevê a produção no primeiro semestre de 2027, sem mês oficial. Não colocar mês, preço nem versão. O último story leva sticker de link para o WhatsApp: "Quero saber primeiro."</div>'},
+{id:'S3',t:'Trinca fixada',sub:'Três posts que funcionam como um banner do momento',body:'<p class="txt">Fixar três posts que funcionam como um banner do momento, como a Toyota Brasil faz.</p><div class="tblw"><table style="min-width:420px"><thead><tr><th>Período</th><th>O que fixar</th></tr></thead><tbody><tr><td>Agora até 30/11</td><td>Ofertas da Black Friday</td></tr><tr><td>Dezembro</td><td>Natal na nossa fachada (D1) + Corolla 60 anos + prova social (D8)</td></tr><tr><td>Janeiro</td><td>Verão (D4) + test drive (C1) + Corolla Deck</td></tr></tbody></table></div>'},
+{id:'S4',t:'Bio',sub:'Proposta vai junto com a nova identidade',body:'<p class="txt">Nome claro e objetivo, uma linha de síntese no espírito "momentos que importam" da Toyota global, WhatsApp e endereço. Proposta a enviar junto com a nova identidade visual.</p>'+refChips(['global'])}
+];
+
+const CHECK=['Isso acrescenta algo na decisão de compra de quem vai comprar?','Fala como concessionária para o cliente, e não como montadora para a mídia?','Tem uma mensagem só, que não repete o que já está no feed?','Todo texto da arte faz o cliente querer abrir o post?','Lettering integrado à imagem, sem box?','Letra legível para 35+ sem zoom?','Imagem real ou oficial, sem rosto de IA?','Conversa com o feed claro, sem quebrar a página?','Dado técnico com fonte oficial, modelo e versão?','Legenda curta, com conteúdo real e fechamento da bandeira?','Se a arte fala de garantia de 10 anos, o selo oficial está nela?'];
+
+const BAND={td:{n:'Toyota T-Drive',e:'[endereço a confirmar, Alphaville]',w:'(11) 99631-7500'},ql:{n:'Toyota Quality',e:'Av. Aniello Pratici, 350, Guarulhos | Av. São Miguel, 8777, São Miguel Paulista',w:'(11) 98980-2271'},ts:{n:'T-Service Guarulhos',e:'Av. Monteiro Lobato, 371, Guarulhos/SP',w:'(11) 96922-0010'}};
+let band='td';try{band=localStorage.getItem(LS+'-band')||'td'}catch(e){}
+const fech=(p)=>{const b=BAND[band];return '📍 '+(p?p.replace('{n}',b.n):'Visite a '+b.n)+': '+b.e+'\n📲 Fale com a nossa equipe pelo WhatsApp: '+b.w+'\nConsulte condições.'};
+
+/* ---------- render ---------- */
+const chev='<svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>';
+function acts(id){return '<div class="f"><div class="k">Sua decisão sobre '+id+'</div><div class="acts"><button class="btn ok" data-id="'+id+'" data-v="ok" aria-pressed="false">Aprovar</button><button class="btn aj" data-id="'+id+'" data-v="aj" aria-pressed="false">Quero ajustar</button></div></div><div class="f"><label class="k" for="nt-'+id+'">Sua observação sobre '+id+'</label><textarea id="nt-'+id+'" data-nt="'+id+'" placeholder="Escreva aqui o que mudar nesta peça"></textarea></div>'}
+function card(id,title,sub,inner){return '<details class="sc" id="'+id+'" data-st=""><summary><span class="num">'+id+'</span><span class="st"><h3>'+esc(title)+'</h3><div class="sub">'+esc(sub)+'</div></span><span class="badge" data-badge>'+chev+'</span></summary><div class="body">'+inner+'</div></details>'}
+const fld=(k,v,cls)=>v?'<div class="f'+(cls?' '+cls:'')+'"><div class="k">'+k+'</div><p class="txt" style="white-space:pre-line">'+esc(v)+'</p></div>':'';
+
+$('#calBody').innerHTML=D.map(d=>'<tr><td><b>'+d.id+'</b></td><td><a href="#conteudos" data-go="'+d.id+'">'+esc(d.t)+(d.tsv?' (T-Service também)':'')+'</a></td><td>'+esc(d.fmt)+'</td><td>'+esc(d.q)+'</td></tr>').join('');
+$('#calC').innerHTML=C.map(c=>'<tr><td><b>'+c.id+'</b></td><td><a href="#cesar" data-go="'+c.id+'">'+esc(c.t)+'</a></td><td>'+esc(c.fmt)+'</td><td>'+esc(c.uso)+'</td></tr>').join('');
+$('#checklist').innerHTML=CHECK.map(c=>'<li>'+esc(c)+'</li>').join('');
+$('#depoisMock').innerHTML=depois();
+
+$('#listD').innerHTML=D.map(d=>card(d.id,d.t,d.fmt+' · '+d.q+(d.tsv?' · T-Service também':''),
+ '<div class="split'+(d.wide||big(d)?' wide':'')+'"><div class="mock">'+(big(d)?refArt(d.refs):d.art())+''+(big(d)||d.mock?'':'<p class="mini">Rascunho de composição. Os recados amarelos não entram na arte.</p>')+'</div><div class="fields">'+
+ fld('1. Objetivo: o que soma para o cliente',d.soma)+fld('2. Formato',d.fmt+(/Reels|Animação/.test(d.fmt)?' · 1080 x 1920 (9:16)':' · 1080 x 1350 (4:5)')+' · logo da bandeira em todas as lâminas')+fld('3. Ideia visual',d.ideia)+fld('4. Texto na arte',d.texto||(d.ideia?'O texto de cada card está na ideia visual, acima.':'Ver o quadro ao lado.'))+
+ '<div class="f"><div class="k">5. Legenda</div><div class="cap" data-cap="'+d.id+'"><button class="btn sm cp" data-copycap="'+d.id+'">Copiar</button><span data-legtxt></span></div></div>'+
+ (d.nao?'<div class="dont"><b>6. Evitar:</b> '+esc(d.nao)+'</div>':'')+
+ (big(d)||!d.refs.length?'':'<div class="f"><div class="k">Referências para esta peça</div>'+refChips(d.refs)+'</div>')+acts(d.id)+'</div></div>')).join('');
+
+$('#listC').innerHTML=C.map(c=>card(c.id,c.t,c.fmt+' · '+c.uso,
+ '<div class="grid2"><div class="fields">'+fld('A ideia',c.obj)+(c.ref?fld('Referência',c.ref):'')+
+ (c.takes?'<div class="f"><div class="k">'+(c.takesK||'Sugestão de takes')+'</div><ol class="takes">'+c.takes.map(t=>'<li>'+esc(t)+'</li>').join('')+'</ol></div>':'')+'</div>'+
+ '<div class="fields">'+c.mais.map(m=>fld(m[0],m[1],m[0]=='Cuidado'?'':'')).join('')+(c.refs.length?'<div class="f"><div class="k">Referências</div>'+refChips(c.refs)+'</div>':'')+acts(c.id)+'</div></div>')).join('');
+
+$('#listS').innerHTML=SOC.map(s=>card(s.id,s.t,s.sub,'<div class="fields">'+s.body.replace('DECK',deck())+acts(s.id)+'</div>')).join('');
+
+$('#refGrid').innerHTML=Object.keys(REF).map(k=>{const r=REF[k];return '<article class="refcard" id="ref-'+k+'"><div class="im'+(r.img?'':' none')+'"><span class="who'+(r.nova?' nova':'')+'">'+(r.nova?'Nova · ':'')+esc(r.who)+'</span>'+(r.vid?'<video src="video/'+r.vid+'" poster="img/ref/'+r.img+'" muted loop playsinline controls preload="none"></video>':r.img?'<img src="img/ref/'+r.img+'" alt="'+esc(r.t)+'" loading="lazy">':'Post indisponível sem login')+'</div><div class="bd"><h3>'+esc(r.t)+'</h3><p class="q">'+esc(r.q)+'</p><span class="ts">'+esc(r.ts)+'</span><div class="k" style="margin:0">Entra em</div><div class="uses">'+(r.uses.length?r.uses.map(u=>'<button class="use" data-go="'+u+'">'+(u=='geral'?'Visão geral':u)+'</button>').join(''):'<span class="mini">A definir</span>')+'</div>'+(r.url?'<a class="open" href="'+r.url+'" target="_blank" rel="noopener">Abrir no Instagram ↗</a>':'<span class="mini">Print enviado pelo Lucas</span>')+'</div></article>'}).join('');
+
+/* ---------- alterações (pedido da Dê, 26/11) ---------- */
+const TDF='\n📲 Fale com a nossa equipe pelo WhatsApp: (11) 99631-7500\nConsulte condições.';
+const A=[
+{id:'A1',band:'Toyota T-Drive',t:'Anexo 1: revisão com flexibilidade',img:'anexo1.png',ped:'Aqui menos texto.',
+ err:`Aperto de mão de banco de imagem com rosto de IA, que não diz nada sobre revisão. Se eu tiro o texto, essa foto serve para venda, consórcio ou seminovo. A imagem tem que comunicar sozinha. Embaixo, três níveis de texto (pergunta, headline, tarja) e mais um parágrafo. A nossa alteração de 19/11 tirou texto, mas manteve a tarja e a mesma foto. Dá para ir além.`,
+ com:`Uma coisa só: a revisão se encaixa na rotina do cliente, e não o contrário. Isso é munição para ele agendar.`,
+ sug:[['Visual','Foto real da nossa oficina, clara. O Toyota do cliente no elevador e, em primeiro plano, a chave do carro sobre uma agenda ou o celular mostrando o agendamento confirmado. O carro pode ficar desfocado ao fundo.'],['Texto na arte','"A revisão entra na sua agenda. Não o contrário." em lettering integrado, sem tarja. Nada mais.'],['Sai','A pergunta do topo, a tarja vermelha, o parágrafo do rodapé, o casal de IA.'],['Imagem','Take do César na oficina da T-Drive, ou do banco de pós-venda dele.']],
+ leg:[{lab:'Legenda',text:`🔧 A revisão entra na sua agenda. Não o contrário.\n\nNa Toyota T-Drive, você escolhe o dia e o horário, e o seu Toyota fica com uma equipe treinada no padrão da marca.\n\n📍 Visite a Toyota T-Drive: [endereço]`+TDF+`\n\n#toyotatdrive #toyotabrasil #toyota #revisaotoyota`}]},
+{id:'A4',band:'Toyota T-Drive · vira carrossel',t:'Anexo 4: Yaris Cross, "o varejo de SUVs tem um novo rei"',img:'anexo4.png',ped:'Correção: o Yaris Cross foi lançado em novembro de 2025, com entregas a partir de fevereiro.',
+ err:`Três pontos. Primeiro, "rei" é do Corolla: o título de rei das ruas é dele, e é justamente nisso que a BYD está provocando a Toyota com o "príncipe das ruas". A gente não entrega a coroa para outro modelo nem entra nessa briga pela porta errada. Segundo, é mais um post de liderança, colado nos outros. Terceiro, selo redondo, tarja e linha de topo é peso que não precisa. E vale corrigir o "Chegou em fevereiro": ele foi lançado em novembro de 2025, com entregas a partir de fevereiro.`,
+ com:`Não é "ele é o primeiro". É o que ser o primeiro muda para quem compra: valoriza na troca, tem rede preparada, manutenção prevista e até 10 anos de garantia.`,
+ sug:[['Formato','Deixa de ser estático e vira a capa do carrossel do Yaris Cross, o mesmo da peça D6 na aba Conteúdos. Depois dele, liderança sai do feed.'],['Regra das lâminas','Uma ideia por lâmina, headline integrada à foto e no máximo uma linha de apoio. Sem box, sem ícone, sem selo decorativo. Foto real ou oficial ocupando a lâmina inteira.']],
+ car:['Capa. "O SUV mais escolhido do Brasil." Apoio: "Mas o que isso muda na sua vida?" A foto atual do Yaris na cidade, mais clara. É a única vez que a liderança aparece.','Virada. "Quando muita gente escolhe o mesmo carro, isso trabalha a seu favor." Vários Yaris Cross de cores diferentes no nosso pátio, vistos de cima.','Valorização na troca. "Carro desejado vale mais na hora da troca." Apoio: "Quem procura um seminovo procura um Yaris Cross." A chave entregue na avaliação de troca.','Demanda e rede preparada. "Muita gente rodando, rede pronta para atender." Apoio: "Peça disponível e equipe que conhece o seu carro." O Yaris no elevador da nossa oficina, take do César.','Manutenção prevista. "Você sabe o que vai fazer. E quando." Apoio: "Revisões com itens e intervalos definidos."','Garantia. "Até 10 anos de garantia." O 10 gigante, integrado à foto, é o destaque mais forte. Apoio: "Fazendo as revisões na rede Toyota, sem custo a mais." Selo oficial de 10 anos obrigatório, com a nota legal legível: "Até 10 anos ou 200 mil km, veículos fabricados a partir de 2020, com as revisões programadas na rede Toyota."','Test drive. "Agora sinta por que ele é o mais escolhido." Apoio: "Agende seu test drive." Vista do banco do motorista, mãos no volante.'],
+ warn:'Validar antes de publicar: o número da Fenabrave (4.288 em outubro) e a nota legal do selo. Não colocar número de valorização sem fonte.',
+ leg:[{lab:'Legenda',text:`👑 Só em outubro, 4.288 pessoas escolheram o Yaris Cross no varejo.\n\nE isso conta a seu favor. Carro procurado vale mais na hora da troca. Tem rede pronta para atender e peça disponível. A manutenção tem data e itens definidos. E, com as revisões feitas na rede Toyota, a garantia chega a até 10 anos.\n\n📍 Faça um test drive na Toyota T-Drive e descubra por quê: [endereço]`+TDF+`\n\nFonte: Fenabrave, varejo, outubro de 2026. Garantia: programa Toyota 10, até 10 anos ou 200 mil km para veículos fabricados a partir de 2020, com as revisões programadas realizadas na rede Toyota.\n\n#toyotatdrive #toyotabrasil #toyota #yariscross`}]},
+{id:'A5',band:'Toyota T-Drive',t:'Anexo 5: Yaris Cross, líder entre os SUVs compactos',img:'anexo5.png',ped:'Muito texto, fica difícil de ler. Já foram aprovados cerca de 50 conteúdos falando de liderança.',
+ err:`Aqui tem muita coisa ao mesmo tempo: logo, headline de liderança, parágrafo dentro de box, três blocos com título e texto (híbrido, Toyota Safety Sense, conectividade) e nota de rodapé. Rolando o feed, fica difícil ler tudo. É liderança de novo, colada no Anexo 4, e são três assuntos numa arte só. Um banner, um assunto.`,
+ com:`A liderança sai, porque já está no carrossel do Anexo 4. Dos três blocos, fica um só: o híbrido flex que não precisa de tomada. É a dúvida que mais trava quem pensa em híbrido, e a arte só precisa gerar a curiosidade para o cliente abrir o post.`,
+ sug:[['Visual','Foto clara do Yaris Cross estacionado numa rua da cidade, de dia, ao lado de um ponto de recarga ou de uma tomada na parede, sem cabo nenhum ligado. A tomada vazia conta a história sem precisar de texto.'],['Texto na arte','"Híbrido sem tomada?" em lettering integrado ao cenário, perto da tomada. Só isso. A explicação vai para a legenda.'],['Sai','A palavra "líder", o parágrafo em box, os três blocos de benefício, a nota de rodapé.'],['Segurança e conectividade','Viram peças próprias depois, uma de cada vez. Não entram aqui.']],
+ leg:[{lab:'Legenda',text:`🔋 Híbrido sem tomada? Sim.\n\nNo Yaris Cross Hybrid, o motor flex e o elétrico trabalham juntos, e a bateria se recarrega sozinha nas frenagens e desacelerações. Você só abastece, com etanol ou gasolina.\n\n📍 Faça um test drive na Toyota T-Drive e sinta a diferença: [endereço]`+TDF+`\n\n#toyotatdrive #toyotabrasil #toyota #yariscross`}]},
+{id:'A6',band:'Toyota T-Drive',t:'Anexo 6: Kaizen',img:'anexo6.png',ped:'Novamente, muito texto.',
+ err:`Foto preto e branco de operários com cara de IA, parágrafo sobre o Sistema Toyota de Produção e três boxes com ícone. Isso é conteúdo de montadora falando do processo dela. O cliente não compra TPS, ele compra o resultado: um carro que quebra pouco e dura.`,
+ com:`Kaizen é a razão de o Toyota do cliente ser confiável. O princípio japonês fica nomeado, direto, mas a mensagem é o que ele ganha.`,
+ sug:[['Visual','Caminho sutil, na linha do ioiô da Volvo. Fundo branco, limpo. As silhuetas das gerações do Corolla lado a lado, da primeira à atual, cada uma um pouco mais evoluída. Conversa com os 60 anos do Corolla.'],['Texto na arte','"KAIZEN" grande e, embaixo, leve: "Melhorando um pouco todos os dias há 60 anos."'],['Sai','A foto de IA, o parágrafo, os três boxes, a tarja.'],['Validar','Silhuetas feitas a partir de imagens oficiais Toyota, sem inventar modelos.']],
+ leg:[{lab:'Legenda',text:`🇯🇵 Kaizen é o princípio japonês de melhoria contínua. Pequenos ajustes todos os dias, por décadas. É por isso que um Toyota quebra pouco e dura tanto.\n\n📍 Visite a Toyota T-Drive: [endereço]`+TDF+`\n\n#toyotatdrive #toyotabrasil #toyota #kaizen`}]},
+{id:'A3',band:'Toyota Quality',t:'Anexo 3: SW4, o valor do seu Toyota',img:'anexo3.png',ped:'Aqui precisa mudar a comunicação. Texto não fez sentido.',
+ err:`O argumento é bom, é exatamente o tipo de valor que eu pedi: revisão em dia preserva o valor na revenda. Mas o argumento fica escondido na arte. Headline em três linhas, duas tarjas que repetem a ideia, três selos no rodapé, tudo escuro. E "algumas escolhas continuam fazendo diferença muito depois da compra" pode ficar mais concreto. A nossa versão de 19/11 melhorou o texto, mas continua sendo texto em cima de carro.`,
+ com:`Cada revisão feita na rede Toyota vira dinheiro na hora da troca. O cliente tem que ver isso, não ler.`,
+ sug:[['Visual','Close do manual de manutenção aberto, com os carimbos de revisão da Toyota Quality em sequência. Ao fundo, desfocada, a SW4 no nosso showroom, com luz clara.'],['Texto na arte','"Cada carimbo vale na revenda." integrado à página do manual, como se fosse mais uma anotação. Nada mais.'],['Sai','As duas tarjas, os três selos, o fundo escuro.'],['Imagem','Foto real, feita na nossa loja. Se não tiver o manual carimbado em mãos, pedir ao César.']],
+ leg:[{lab:'Legenda',text:`📘 Cada carimbo vale na revenda.\n\nNa hora da troca, o histórico de revisões na rede Toyota mostra procedência e dá segurança a quem compra. Revisão em dia hoje é valor amanhã.\n\n📍 Visite a Toyota Quality: Av. Aniello Pratici, 350, Guarulhos | Av. São Miguel, 8777, São Miguel Paulista\n📲 Fale com a nossa equipe pelo WhatsApp: (11) 98980-2271\nConsulte condições.\n\n#toyotaquality #toyotabrasil #toyota #revisaotoyota`}]},
+{id:'A2',band:'T-Service Guarulhos',t:'Anexo 2: revisão com padrão Toyota, fora da garantia',img:'anexo2.png',ped:'Aqui querem menos texto.',
+ err:`O mecânico sorrindo para a câmera tem rosto de IA, e o cliente percebe. No pós-venda isso pesa: a ideia é gerar confiança no técnico, então o melhor é mostrar o nosso técnico de verdade. Além disso: linha de topo, headline, duas tarjas e frase de rodapé. A nossa versão de 19/11 tirou texto, mas manteve a foto e a tarja.`,
+ com:`A garantia acabou, mas o padrão de cuidado continua, perto de casa. É o motivo para o dono de um Toyota fora da garantia vir para a T-Service.`,
+ sug:[['Visual','Take real do César na T-Service: mãos de um mecânico nosso trabalhando no motor ou no freio de um Toyota, ambiente claro e organizado. Mãos e detalhe valem mais do que sorriso posado.'],['Texto na arte','"A garantia acabou. O cuidado, não." em lettering integrado, sem tarja.'],['Versão animada (recomendo)','A luz do painel piscando, zoom na peça e a frase aparecendo. É o movimento que deixa o pós-venda premium.'],['Sai','O rosto de IA, a linha de topo, as tarjas, a frase de rodapé.'],['Corrigir','A hashtag é #tserviceguarulhos, não #tservicequality.']],
+ leg:[{lab:'Legenda',text:`🔧 A garantia acabou. O cuidado com o seu Toyota, não.\n\nNa T-Service Guarulhos, cada revisão segue o padrão Toyota, com mão de obra especializada na marca.\n\n📍 Visite a T-Service Guarulhos: Av. Monteiro Lobato, 371, Guarulhos\n📲 Fale com a nossa equipe pelo WhatsApp: (11) 96922-0010\nConsulte condições.\n\n#tserviceguarulhos #toyotabrasil #toyota #revisaotoyota`}]},
+{id:'DK',band:'T-Drive e Quality · ainda sem arte',t:'Corolla Deck 1, 2 e 3',ped:'Conteúdo novo. One Voice: só o nome Corolla Deck e os 5 pilares oficiais, sem interpretações. Público 35+, pouco texto na arte.',
+ err:`Três estáticos seguidos do mesmo carro, cada um com headline e texto secundário, um do lado do outro no feed. É a mesma repetição do Yaris. E "Sensação de SUV" e "Pensada para o dia a dia" são frases que podem ficar mais próprias do Deck. O Deck é status, é o carro que a pessoa quer que olhem. A arte tem que ter essa presença.`,
+ keep:`One Voice. Só o nome Corolla Deck, os 5 pilares oficiais e as imagens oficiais da Toyota. Sem mês de lançamento, preço ou versão; a Toyota fala em produção no primeiro semestre de 2027.`,
+ com:`Um estático de revelação e um carrossel. O Deck 2 e o Deck 3 deixam de ser estáticos.`,
+ sug:[['Estático, visual','Foto oficial com o Deck em ângulo baixo, imponente, fundo claro.'],['Estático, texto na arte','"COROLLA DECK" enorme atrás do carro, com a picape sobrepondo parte das letras. Embaixo, leve: "A picape da família Corolla."'],['Sai','Tarja, box, rodapé com texto.']],
+ carK:'Carrossel: os 5 pilares, um por lâmina',car:['Capa: "Corolla Deck. Conheça de perto." com a foto oficial mais bonita.','Dirigibilidade e estabilidade de SUV, na cidade e na estrada.','Espaço e conforto na segunda fileira.','Design moderno, robusto e sofisticado.','Caçamba com acesso facilitado e tampa assistida.','Tecnologia híbrida flex Toyota.','"Chega em 2027. Seja o primeiro a saber."'],
+ warn:'Foto oficial ocupando cada lâmina e a frase integrada à imagem. Esse mesmo material alimenta o destaque Corolla Deck.',
+ leg:[{lab:'Legenda do estático',body:`🛻 Corolla Deck. A picape da família Corolla.\n\nConforto para quem vai a bordo, praticidade para levar o que faz parte do seu dia a dia e a confiabilidade Toyota. Chega em 2027.`,tags:'#toyotabrasil #toyota #corolladeck'},{lab:'Legenda do carrossel',body:`🛻 Arrasta para o lado e conheça o Corolla Deck em cinco pontos. Quer ser o primeiro a saber das novidades? Chama a nossa equipe.`,tags:'#toyotabrasil #toyota #corolladeck'}]},
+{id:'SR',band:'T-Drive e Quality · ainda sem arte',t:'Nova fábrica em Sorocaba',ped:'Feedback da versão anterior: o consumidor não é a fábrica. Não interessa falar de geração de empregos nem de mão de obra brasileira. Falar do que importa para quem compra.',
+ err:`A headline "NOVA FÁBRICA EM SOROCABA" é título de notícia, é a montadora falando com a mídia. "É de lá que sai o seu próximo Corolla" chegou perto, mas a legenda fecha perguntando "qual Corolla marcou a sua história?", que é outro assunto. A versão sugerida é a mesma da peça D5, na aba Conteúdos.`,
+ com:`A informação é a mesma, mas da perspectiva de quem compra: mais capacidade significa menos espera, automação significa precisão, e tudo isso termina em garantia.`,
+ sug:[['Estático, visual','A nova fábrica, imagem oficial, clara.'],['Estático, texto na arte','"O futuro da Toyota também é feito no Brasil." A provocação fica na arte; a explicação vai para a legenda.'],['Não entra','A palavra Toyota repetida, empregos, valor de investimento.']],
+ carK:'Carrossel: um número por lâmina, grande e integrado à foto',car:['Capa: "A Toyota acelerou. E isso muda mais para você do que parece."','"100 mil carros por ano": capacidade da nova fábrica. Menos espera pelo seu Toyota.','Solda das carrocerias praticamente toda feita por robôs: mais precisão, menos erro.','Cerca de 60% da engenharia de processos feita no Brasil: pensado para o nosso piso, com o rigor japonês.','"Feito para durar." + selo oficial de 10 anos de garantia (obrigatório) e nota legal legível.'],
+ warn:'Validar o índice exato de solda robótica no comunicado oficial da Toyota antes de citar número.',
+ leg:[{lab:'Legenda',body:`🏭 Um novo capítulo começou em Sorocaba.\n\nMais capacidade de produção, solda feita por robôs e o padrão de qualidade Toyota. Da fábrica direto para as ruas e para as suas próximas histórias.`,tags:'#toyotabrasil #toyota #toyotasorocaba'}]}
+];
+const AIDS=A.map(a=>a.id);
+const TAGS={td:'#toyotatdrive',ql:'#toyotaquality',ts:'#tserviceguarulhos'};
+const AL={};
+$('#listA').innerHTML=A.map(a=>card(a.id,a.t,a.band,
+ '<div class="split'+(a.img?'':' wide')+'">'+(a.img?'<div class="mock"><figure class="rv bad"><span class="tagbad">Arte atual</span><img src="img/alt/'+a.img+'" alt="'+esc(a.t)+'" loading="lazy"><figcaption><b>'+esc(a.t.split(':')[0])+'</b><span>Como veio no doc de 19/11</span></figcaption></figure></div>':'')+'<div class="fields">'+
+ fld('Pedido de alteração',a.ped)+fld('O que pode melhorar',a.err)+(a.keep?fld('O que não muda',a.keep):'')+fld('O que a peça precisa comunicar',a.com)+
+ '<div class="f"><div class="k">Sugestão para o Design</div><ul class="clean">'+a.sug.map(s=>'<li><b>'+esc(s[0])+':</b> '+esc(s[1])+'</li>').join('')+'</ul></div>'+
+ (a.car?'<div class="f"><div class="k">'+esc(a.carK||'Carrossel lâmina a lâmina')+'</div><ol class="takes">'+a.car.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ol></div>':'')+
+ (a.warn?'<div class="warn">'+esc(a.warn)+'</div>':'')+
+ a.leg.map((l,i)=>{const k=a.id+'-'+i;AL[k]=l;return '<div class="f"><div class="k">'+esc(l.lab)+'</div><div class="cap" data-acap="'+k+'"><button class="btn sm cp" data-copycap="'+k+'">Copiar</button><span data-legtxt></span></div></div>'}).join('')+
+ acts(a.id)+'</div></div>')).join('');
+function alegs(){document.querySelectorAll('[data-acap]').forEach(el=>{const l=AL[el.dataset.acap];el.querySelector('[data-legtxt]').textContent=l.body?l.body+'\n\n'+fech(l.cta)+'\n\n'+TAGS[band]+' '+l.tags:l.text})}
+
+/* legendas */
+function legs(){document.querySelectorAll('[data-cap]').forEach(el=>{const d=D.find(x=>x.id==el.dataset.cap);el.querySelector('[data-legtxt]').textContent=d.leg+'\n\n'+fech(d.cta)+(d.after?'\n\n'+d.after:'')});alegs()}
+$('#band').value=band;$('#band').addEventListener('change',e=>{band=e.target.value;try{localStorage.setItem(LS+'-band',band)}catch(_){}legs()});legs();
+
+/* aprovação */
+const ALL=[...D.map(d=>[d.id,d.t]),...A.map(a=>[a.id,a.t]),...C.map(c=>[c.id,c.t]),...SOC.map(s=>[s.id,s.t])];
+function paint(id){const st=(S[id]||{}).v||'';const el=document.getElementById(id);if(!el)return;el.dataset.st=st;
+ el.querySelectorAll('[data-v]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v==st?'true':'false'));
+ const bd=el.querySelector('[data-badge]');bd.innerHTML=(st=='ok'?'Aprovado ':st=='aj'?'Ajustar ':'')+chev;
+ const ta=el.querySelector('[data-nt]');if(ta&&document.activeElement!==ta)ta.value=(S[id]||{}).n||''}
+function summary(){let ok=0,aj=0,no=0;const lo=[],la=[],ln=[];
+ ALL.forEach(([id,t])=>{const s=S[id]||{};if(s.v=='ok'){ok++;lo.push(id+' ('+t+')'+(s.n?': '+s.n:''))}else if(s.v=='aj'){aj++;la.push(id+' ('+t+'): '+(s.n||'sem observação'))}else{no++;ln.push(id)}});
+ $('#nOk').textContent=ok;$('#nAj').textContent=aj;$('#nNo').textContent=no;
+ let txt='Validação dos briefings Toyota (pós-alinhamento com a Desirée)\n\n';
+ txt+='✅ Aprovado: '+(lo.length?'\n'+lo.map(x=>'• '+x).join('\n'):'nada ainda')+'\n\n';
+ txt+='✏️ Ajustar: '+(la.length?'\n'+la.map(x=>'• '+x).join('\n'):'nada')+'\n\n';
+ if(ln.length)txt+='⏳ Sem resposta: '+ln.join(', ')+'\n\n';
+ const g=(S._geral||'').trim();if(g)txt+='Observações gerais: '+g+'\n';
+ $('#sumTxt').textContent=txt.trim();return txt.trim()}
+document.addEventListener('click',e=>{
+ const b=e.target.closest('[data-v]');if(b){e.preventDefault();const id=b.dataset.id;S[id]=S[id]||{};S[id].v=S[id].v==b.dataset.v?'':b.dataset.v;save();paint(id);summary();return}
+ const c=e.target.closest('[data-copycap]');if(c){e.preventDefault();const t=c.parentElement.querySelector('[data-legtxt]').textContent;copy(t,()=>{c.textContent='Copiado';setTimeout(()=>c.textContent='Copiar',1600)},c.parentElement.querySelector('[data-legtxt]'));return}
+ const g=e.target.closest('[data-go]');if(g){e.preventDefault();go(g.dataset.go)}
+});
+document.addEventListener('input',e=>{const t=e.target;if(t.dataset.nt){const id=t.dataset.nt;S[id]=S[id]||{};S[id].n=t.value;if(t.value.trim()&&!S[id].v)S[id].v='aj';save();paint(id);summary()}if(t.id=='geral'){S._geral=t.value;save();summary()}});
+function copy(t,done,sel){const fb=()=>{try{const r=document.createRange();r.selectNodeContents(sel);const s=getSelection();s.removeAllRanges();s.addRange(r);$('#toast').textContent='Texto selecionado. Copie com o menu do celular.'}catch(_){}};
+ try{navigator.clipboard.writeText(t).then(done,fb)}catch(_){fb()}}
+$('#copy').addEventListener('click',()=>{const t=summary();copy(t,()=>{$('#toast').textContent='Copiado. Agora é só colar no WhatsApp.'},$('#sumTxt'))});
+try{$('#geral').value=S._geral||''}catch(_){}
+ALL.forEach(([id])=>paint(id));summary();
+
+/* abas */
+const TABS=['geral','designer','conteudos','alteracoes','cesar','social','referencias','validacao'];
+/* faixa de referências, blocos da visão geral e números */
+$('#mq').innerHTML=(()=>{const h=Object.keys(REF).filter(k=>REF[k].img).map(k=>'<a href="#referencias" data-ref="'+k+'" title="'+esc(REF[k].t)+'"><img src="img/ref/'+REF[k].img+'" alt="" loading="lazy"></a>').join('');return h+h})();
+document.addEventListener('click',e=>{const a=e.target.closest('[data-ref]');if(a){e.preventDefault();history.replaceState(null,'','#referencias');show('referencias');const el=document.getElementById('ref-'+a.dataset.ref);setTimeout(()=>scrollTo({top:el.getBoundingClientRect().top+scrollY-70,behavior:'smooth'}),40);return}
+ const t=e.target.closest('[data-tab]');if(t){history.replaceState(null,'','#'+t.dataset.tab);show(t.dataset.tab);scrollTo({top:document.querySelector('.tabs').offsetTop,behavior:'smooth'})}});
+(()=>{const delays={l1:0,l2:.28,l3:.62};document.querySelectorAll('.hero h1>span').forEach(line=>{const d=delays[line.className]||0;let i=0;line.innerHTML=line.textContent.split(' ').map(w=>'<span class="w">'+[...w].map(c=>'<span class="ch" style="--i:'+(i++)+';--d:'+d+'s">'+c+'</span>').join('')+'</span>').join(' ');line.setAttribute('aria-label',line.textContent)});
+const hero=document.querySelector('.hero'),car=document.getElementById('car');if(!hero||!car||matchMedia('(prefers-reduced-motion: reduce)').matches||!matchMedia('(hover:hover)').matches)return;let raf=0;hero.addEventListener('mousemove',e=>{const r=hero.getBoundingClientRect();const x=(e.clientX-r.left)/r.width*2-1,y=(e.clientY-r.top)/r.height*2-1;cancelAnimationFrame(raf);raf=requestAnimationFrame(()=>{car.style.setProperty('--mx',x.toFixed(3));car.style.setProperty('--my',y.toFixed(3))})});hero.addEventListener('mouseleave',()=>{car.style.setProperty('--mx',0);car.style.setProperty('--my',0)})})();
+(()=>{const car=document.getElementById('car');if(!car)return;const run=car.querySelector('.car-run'),lines=car.querySelector('.speed'),puff=car.querySelector('.puff'),lamp=car.querySelector('.lamp'),beam=car.querySelector('.beam'),hint=car.querySelector('.car-hint');const still=matchMedia('(prefers-reduced-motion: reduce)').matches;let busy=false,ac=null;
+const SND={src:'audio/supra-a80.mp3',at:11.9,len:4.1};let buf=null,loading=null;
+const ctx=()=>{ac=ac||new(window.AudioContext||window.webkitAudioContext)();if(ac.state==='suspended')ac.resume();return ac};
+const load=()=>loading||(loading=fetch(SND.src).then(r=>r.arrayBuffer()).then(b=>new Promise((ok,no)=>ctx().decodeAudioData(b,ok,no))).then(b=>buf=b).catch(()=>null));
+const synth=()=>{try{const a=ctx(),t=a.currentTime,o=a.createOscillator(),f=a.createBiquadFilter(),g=a.createGain();o.type='sawtooth';o.frequency.setValueAtTime(45,t);o.frequency.exponentialRampToValueAtTime(120,t+.35);o.frequency.exponentialRampToValueAtTime(220,t+1.3);o.frequency.exponentialRampToValueAtTime(60,t+2.3);f.type='lowpass';f.frequency.value=900;o.connect(f);f.connect(g);g.connect(a.destination);g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(.14,t+.06);g.gain.exponentialRampToValueAtTime(.0001,t+2.4);o.start(t);o.stop(t+2.5)}catch(e){}};
+const engine=()=>{try{const a=ctx();if(!buf){load().then(b=>{if(!b)synth()});if(!buf){synth();return}}const t=a.currentTime,s=a.createBufferSource(),g=a.createGain();s.buffer=buf;s.connect(g);g.connect(a.destination);g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.9,t+.05);g.gain.setValueAtTime(.9,t+SND.len-.6);g.gain.linearRampToValueAtTime(0,t+SND.len);s.start(t,SND.at,SND.len)}catch(e){synth()}};
+car.addEventListener('pointerenter',load,{once:true});car.addEventListener('touchstart',load,{once:true,passive:true});car.addEventListener('focus',load,{once:true});
+const flame=car.querySelector('.flame'),shine=car.querySelector('.car-shine'),heroIn=document.querySelector('.hero-in'),chars=[...document.querySelectorAll('.hero h1 .ch')];
+const gust=()=>chars.forEach((c,i)=>c.animate([{transform:'none'},{transform:'skewX(-14deg) translateX(.08em)',offset:.35},{transform:'skewX(4deg)',offset:.7},{transform:'none'}],{duration:620,delay:120+i*14,easing:'ease-out'}));
+const go=()=>{if(busy||still)return;busy=true;hint&&hint.classList.add('off');engine();
+lamp.animate([{opacity:.35},{opacity:1},{opacity:.2},{opacity:1},{opacity:.95}],{duration:520,fill:'forwards'});
+flame.animate([{opacity:0,transform:'scale(.4)'},{opacity:1,transform:'scale(1.1)'},{opacity:.2,transform:'scale(.6)'},{opacity:1,transform:'scale(1.3)'},{opacity:0,transform:'scale(.5)'}],{duration:520,delay:160,easing:'steps(5,end)'});
+const sh=run.animate([{transform:'none'},{transform:'translate(-2px,1px) rotate(-.5deg)'},{transform:'translate(2px,0) rotate(-1deg)'},{transform:'translate(-2px,1px) rotate(-.7deg)'},{transform:'translate(2px,0) rotate(-1.3deg)'},{transform:'translate(-1px,1px) rotate(-1deg)'},{transform:'translate(-3%,0) rotate(-1.8deg)'}],{duration:800,easing:'linear',fill:'forwards'});
+sh.onfinish=()=>{lines.classList.add('on');puff.classList.remove('on');void puff.offsetWidth;puff.classList.add('on');gust();
+heroIn.animate([{transform:'none'},{transform:'translate(3px,-2px)'},{transform:'translate(-3px,2px)'},{transform:'translate(2px,1px)'},{transform:'none'}],{duration:320,easing:'linear'});
+const out=run.animate([{transform:'translate(-3%,0) rotate(-1.8deg)',filter:'blur(0)'},{transform:'translateX(160vw) rotate(0)',filter:'blur(7px)'}],{duration:600,easing:'cubic-bezier(.55,0,.85,.35)',fill:'forwards'});sh.cancel();
+out.onfinish=()=>{setTimeout(()=>{const back=run.animate([{transform:'translateX(-160vw)',filter:'blur(8px)'},{transform:'translateX(2%)',filter:'blur(0)',offset:.72},{transform:'translateX(1%) rotate(1.5deg)',offset:.86},{transform:'none'}],{duration:1500,easing:'cubic-bezier(.16,.84,.3,1)',fill:'forwards'});out.cancel();
+setTimeout(()=>lines.classList.remove('on'),900);back.onfinish=()=>{back.cancel();shine&&shine.animate([{backgroundPosition:'130% 0'},{backgroundPosition:'-30% 0'}],{duration:900,easing:'ease-in-out'});lamp.animate([{opacity:1},{opacity:.35}],{duration:600,fill:'forwards'});busy=false}},420)}}};
+car.addEventListener('click',go);car.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go()}})})();
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches){document.querySelectorAll('.stats b[data-n]').forEach(b=>{const n=+b.dataset.n;let i=0;const st=performance.now();const step=now=>{const p=Math.min(1,(now-st)/1100);b.textContent=Math.round(n*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(step)};b.textContent='0';setTimeout(()=>requestAnimationFrame(step),500)})}
+function show(t){if(!TABS.includes(t))t='geral';TABS.forEach(x=>{const p=document.getElementById('p-'+x);p.hidden=x!==t;p.classList.remove('in');if(x===t){void p.offsetWidth;p.classList.add('in')}});document.querySelectorAll('.tab').forEach(b=>b.setAttribute('aria-selected',b.dataset.t==t?'true':'false'));const a=document.querySelector('.tab[data-t="'+t+'"]');if(a){const w=a.parentElement;w.scrollLeft=a.offsetLeft-w.clientWidth/2+a.offsetWidth/2}}
+function go(id){let tab='conteudos';if(AIDS.includes(id)){tab='alteracoes'}else if(id=='Designer'){tab='designer'}else if(id=='geral'){tab='geral'}else if(id[0]=='C')tab='cesar';else if(id[0]=='S')tab='social';
+ if(location.hash!=='#'+tab)history.replaceState(null,'','#'+tab);show(tab);const el=document.getElementById(id);if(el&&el.tagName=='DETAILS'){el.open=true}
+ const target=el||document.getElementById('p-'+tab);setTimeout(()=>{const y=target.getBoundingClientRect().top+scrollY-70;scrollTo({top:y,behavior:'smooth'})},30)}
+document.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>{history.replaceState(null,'','#'+b.dataset.t);show(b.dataset.t);scrollTo({top:document.querySelector('.tabs').offsetTop,behavior:'smooth'})}));
+addEventListener('hashchange',()=>show(location.hash.slice(1)));
+show(location.hash.slice(1));
+})();
+</script>
+<style>
+.blink{animation:bl 1.2s steps(2,start) infinite}
+@keyframes bl{50%{opacity:.25;box-shadow:none}}
+@media (prefers-reduced-motion:reduce){.d1 .snow,.d1 .bulbs i,.blink{animation:none}}
+
+/* D1: vídeos de referência tocando na própria peça */
+.rvrow{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),300px));gap:16px}
+.rv{margin:0;background:#111;border-radius:14px;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.14)}
+.rv video{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;background:#000}
+.rvrow.one{grid-template-columns:minmax(0,420px)}
+.rv{position:relative}
+.rv img{display:block;width:100%;height:auto}
+.rv figcaption a{display:block;margin-top:8px;color:#ff6b78;font-weight:700;font-size:12px;text-decoration:none}
+.rv.bad{outline:3px solid var(--red)}
+.tagbad{position:absolute;left:10px;top:10px;background:var(--red);color:#fff;font-weight:800;font-size:12px;padding:4px 10px;border-radius:999px;z-index:2}
+.cmp{display:grid;gap:10px}
+.cmp .row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.cmp .row>div{border-radius:12px;padding:12px 14px;font-size:14px;line-height:1.45}
+.cmp .old{background:#fbeaec;color:#7a1a24}
+.cmp .old.cut{text-decoration:line-through;text-decoration-color:rgba(122,26,36,.5)}
+.cmp .new{background:#eef6ef;color:#1d4a2a}
+.cmp .head>div{background:none;padding:0 2px;font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.cmp small{display:block;margin-top:4px;font-size:12px;opacity:.85;text-decoration:none}
+.cmp h4{margin:14px 0 2px;font-family:'Bebas Neue',sans-serif;font-size:26px;font-weight:400;letter-spacing:.01em}
+@media (max-width:560px){.cmp .row{grid-template-columns:1fr}}
+.rv figcaption{padding:10px 12px 12px;color:#fff;font-size:13px;line-height:1.35}
+.rv figcaption b{display:block;font-weight:700;margin-bottom:3px}
+.rv figcaption span{color:#c9c9c9;font-size:12px}
+.refcard .im video{display:block;width:100%;height:100%;object-fit:cover;background:#000}
+/* D1 novo (referência Natal Toyota global) */
+.d1 .ground{position:absolute;left:0;right:0;bottom:0;height:32cqw;background:linear-gradient(180deg,#3a4866,#1c2438);z-index:2;box-shadow:0 -1cqw 3cqw rgba(0,0,0,.25)}
+.santa{position:absolute;right:9cqw;bottom:20cqw;width:20cqw;height:46cqw;z-index:5}
+.santa i{position:absolute;display:block}
+.santa .hat{left:5cqw;top:0;width:10cqw;height:8cqw;background:#c8102e;border-radius:60% 60% 0 0;border-bottom:1.6cqw solid #fff}
+.santa .head{left:5cqw;top:8.5cqw;width:10cqw;height:8cqw;border-radius:45%;background:#f2f2f2}
+.santa .coat{left:1cqw;top:15cqw;width:18cqw;height:20cqw;background:#c8102e;border-radius:6cqw 6cqw 1.5cqw 1.5cqw;border-bottom:2.4cqw solid #fff}
+.santa .belt{left:1cqw;top:25cqw;width:18cqw;height:2.4cqw;background:#111}
+.santa .boots{left:3.5cqw;top:37cqw;width:13cqw;height:9cqw;background:linear-gradient(90deg,#b30f27 0 42%,transparent 42% 58%,#b30f27 58%);border-bottom:2.6cqw solid #111}
+.snowd{position:absolute;inset:0;background-image:radial-gradient(circle,rgba(255,255,255,1) 0 .35cqw,transparent .45cqw),radial-gradient(circle,rgba(200,215,230,.9) 0 .25cqw,transparent .35cqw);background-size:11cqw 11cqw,8cqw 8cqw;background-position:0 0,3cqw 5cqw;animation:snow 9s linear infinite}
+.pines{position:absolute;left:0;right:0;top:70cqw;height:42cqw;background:linear-gradient(180deg,#3d6b57,#24473a);clip-path:polygon(0 100%,7% 30%,14% 100%,18% 100%,27% 5%,36% 100%,42% 100%,52% 25%,62% 100%,67% 100%,78% 0,89% 100%,92% 100%,97% 40%,100% 60%,100% 100%);opacity:.9}
+.sleigh{position:absolute;left:72cqw;top:110cqw;width:30cqw;height:20cqw;background:linear-gradient(180deg,#9c1c1c,#5e0f0f);border-radius:2cqw 6cqw 3cqw 9cqw;border-bottom:1.6cqw solid #d4a83a;z-index:2}
+.art .volt{filter:drop-shadow(0 0 1.2cqw #4fb3ff) drop-shadow(0 0 3cqw rgba(60,150,255,.7));animation:volt 2.2s ease-in-out infinite}
+@keyframes volt{50%{filter:drop-shadow(0 0 .4cqw #4fb3ff) drop-shadow(0 0 1.5cqw rgba(60,150,255,.45))}}
+.refcard .im.none{display:grid;place-items:center;background:repeating-linear-gradient(135deg,#ececea 0 12px,#e3e3e0 12px 24px);color:var(--mute);font-weight:700;font-size:14px;text-align:center;padding:20px}
+.who.nova{background:var(--red)!important;color:#fff}
+@media (prefers-reduced-motion:reduce){.art .volt,.snowd{animation:none}}
+
+/* ===== visual de apresentação: tipografia do Japa no site inteiro ===== */
+:root{--f-d:"Bebas Neue",Anton,Impact,"Arial Narrow",sans-serif;--f-w:"Archivo","Arial Black",sans-serif}
+.hero{position:relative;overflow:hidden;background:radial-gradient(120% 90% at 82% 28%,#ffffff 0,#f2f3f5 52%,#e6e8eb 100%);border-bottom:1px solid var(--line)}
+.hero-in{position:relative;padding-block:26px 36px}
+.hero-top{display:flex;flex-wrap:wrap;gap:8px 22px;align-items:center;justify-content:space-between;position:relative;z-index:3}
+.brandmark{display:flex;align-items:center;gap:10px;font:800 13px var(--f-w);font-stretch:125%;letter-spacing:.34em}
+.brandmark img{width:40px}
+.tiny{font:800 10.5px var(--f-w);font-stretch:125%;letter-spacing:.26em;text-transform:uppercase;color:var(--mute)}
+.hero h1{font-family:var(--f-d);font-weight:400;text-transform:uppercase;line-height:.84;letter-spacing:.004em;margin-top:38px;display:grid;position:relative;z-index:1}
+.hero h1>span{display:block}
+.hero h1 .w{display:inline-block;white-space:nowrap}
+.hero h1 .ch{display:inline-block;animation:chIn .9s cubic-bezier(.2,.9,.25,1) both;animation-delay:calc(var(--d,0s) + var(--i)*32ms);transform-origin:50% 100%}
+@keyframes chIn{from{opacity:0;transform:translateY(.55em) rotate(7deg) scale(.9);filter:blur(10px)}60%{filter:blur(0)}}
+.hero h1 .l3 .ch{background:linear-gradient(100deg,var(--red) 0 42%,#ff8f8f 50%,var(--red) 58% 100%) 120% 0/250% 100% no-repeat;-webkit-background-clip:text;background-clip:text;color:transparent;background-position:100% 0;padding-top:.2em;margin-top:-.2em;animation:chIn .9s cubic-bezier(.2,.9,.25,1) both,shine .7s ease-in-out both;animation-delay:calc(var(--d,0s) + var(--i)*32ms),calc(2.2s + var(--i)*45ms)}
+@keyframes shine{from{background-position:100% 0}to{background-position:0 0}}
+.hero h1 .l1{font-size:clamp(56px,9.6vw,124px);animation-delay:.05s}
+.hero h1 .l2{font-size:clamp(56px,11vw,150px);animation-delay:.15s}
+.hero h1 .l3{font-size:clamp(56px,9.6vw,124px);color:var(--red);animation-delay:.25s}
+.hero-car{position:absolute;z-index:2;right:-5%;top:318px;width:min(540px,44%);animation:drive 1.7s cubic-bezier(.16,.84,.24,1) .6s both;perspective:1200px}
+.car-tilt{position:relative;transform:rotateY(calc(var(--mx,0)*7deg)) rotateX(calc(var(--my,0)*-4deg)) translate3d(calc(var(--mx,0)*14px),calc(var(--my,0)*8px),0);transition:transform .5s cubic-bezier(.2,.8,.2,1);transform-style:preserve-3d}
+.car-tilt img{display:block;width:100%;height:auto;animation:idle 5s ease-in-out 2.4s infinite;filter:drop-shadow(0 22px 18px rgba(0,0,0,.18));transition:filter .4s,transform .5s cubic-bezier(.2,.8,.2,1)}
+.car-floor{position:absolute;left:6%;right:4%;bottom:-2%;height:16%;border-radius:50%;background:radial-gradient(closest-side,rgba(0,0,0,.32),rgba(0,0,0,0));filter:blur(6px);animation:floor 5s ease-in-out 2.4s infinite}
+.lamp{position:absolute;left:58%;top:40%;width:26%;height:16%;border-radius:50%;pointer-events:none;background:radial-gradient(closest-side,rgba(255,255,255,.95),rgba(190,225,255,.55) 45%,rgba(190,225,255,0));opacity:0;animation:lamp 1.1s ease-out 2.2s both}
+.hero-car:hover .car-tilt img{transform:translateY(-8px) scale(1.025);filter:drop-shadow(0 34px 26px rgba(0,0,0,.24)) saturate(1.08)}
+.hero-car:hover .lamp{opacity:.8;transition:opacity .3s}
+@keyframes drive{0%{transform:translateX(-120%);opacity:0;filter:blur(8px)}35%{opacity:1}70%{filter:blur(0)}100%{transform:none}}
+@keyframes idle{50%{transform:translateY(-6px)}}
+@keyframes floor{50%{transform:scaleX(.94);opacity:.8}}
+@keyframes lamp{0%{opacity:0}25%{opacity:1}45%{opacity:.15}65%{opacity:.9}100%{opacity:.35}}
+.hero-car{cursor:pointer;-webkit-tap-highlight-color:transparent;outline:0}
+.car-shine{position:absolute;inset:0;pointer-events:none;background:linear-gradient(105deg,transparent 42%,rgba(255,255,255,.55) 50%,transparent 58%) 130% 0/260% 100% no-repeat;-webkit-mask:url(img/car/gr-supra.png) center/100% 100% no-repeat;mask:url(img/car/gr-supra.png) center/100% 100% no-repeat;animation:carShine 1.2s ease-in-out 2.6s both}
+.hero-car:hover .car-shine{animation:carShine 1.1s ease-in-out both}
+@keyframes carShine{from{background-position:130% 0}to{background-position:-30% 0}}
+.flame{position:absolute;left:-12%;top:66%;width:17%;height:13%;pointer-events:none;opacity:0;transform-origin:100% 50%;border-radius:50%;background:radial-gradient(60% 50% at 100% 50%,#fff6c8 0,#ffb21e 30%,#ff4d00 60%,rgba(255,40,0,0) 100%);filter:blur(1px);z-index:3}
+.hero-car:focus-visible .car-tilt{outline:2px dashed var(--red);outline-offset:6px;border-radius:12px}
+.car-run{position:relative;transform-origin:72% 92%;animation:brake .8s cubic-bezier(.3,.7,.3,1) 2.05s}
+@keyframes brake{30%{transform:rotate(1.3deg) translateX(1.5%)}65%{transform:rotate(-.4deg)}}
+.speed{position:absolute;right:88%;top:18%;width:90%;height:62%;pointer-events:none;opacity:0;background:repeating-linear-gradient(180deg,transparent 0 9px,rgba(21,21,21,.22) 9px 10px,transparent 10px 23px,rgba(235,10,30,.28) 23px 24px,transparent 24px 37px);-webkit-mask:linear-gradient(90deg,transparent,#000 75%);mask:linear-gradient(90deg,transparent,#000 75%);animation:lines 1.7s ease-out .6s both}
+@keyframes lines{0%,55%{opacity:1}100%{opacity:0}}
+.speed.on{animation:none;opacity:1;transition:opacity .2s}
+.beam{position:absolute;left:78%;top:38%;width:70%;height:34%;pointer-events:none;opacity:0;background:radial-gradient(100% 50% at 0 50%,rgba(255,250,225,.7),rgba(255,250,225,0) 100%);transform-origin:0 50%;-webkit-mask:linear-gradient(90deg,#000 20%,transparent);mask:linear-gradient(90deg,#000 20%,transparent)}
+.puff{position:absolute;left:-2%;bottom:6%;width:22%;height:30%;pointer-events:none;z-index:-1}
+.puff i{position:absolute;left:40%;bottom:0;width:42%;aspect-ratio:1;border-radius:50%;background:radial-gradient(closest-side,rgba(140,140,140,.45),rgba(160,160,160,0));opacity:0}
+.puff.on i{animation:puff 1.1s ease-out both}
+.puff.on i:nth-child(2){animation-delay:.12s;left:20%}.puff.on i:nth-child(3){animation-delay:.24s;left:55%}.puff.on i:nth-child(4){animation-delay:.36s;left:30%}
+@keyframes puff{0%{opacity:.9;transform:scale(.3)}100%{opacity:0;transform:translate(-120%,-50%) scale(2.6)}}
+.car-hint{position:absolute;right:6%;bottom:-30px;display:flex;align-items:center;gap:8px;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);white-space:nowrap;animation:hintIn .6s ease 3s both;transition:opacity .4s}
+.car-hint b{width:8px;height:8px;border-radius:50%;background:var(--red);box-shadow:0 0 0 0 rgba(235,10,30,.5);animation:ping 1.6s ease-out 3s infinite}
+.car-hint.off{opacity:0}
+@keyframes hintIn{from{opacity:0;transform:translateY(6px)}}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(235,10,30,0)}100%{box-shadow:0 0 0 0 rgba(235,10,30,0)}}
+@media (max-width:900px){.car-hint{position:static;justify-content:center;margin-top:8px}}
+@media (hover:none){.car-hint{font-size:0}.car-hint::after{content:'Toque no Supra para acelerar (com som)';font-size:11px}}
+@keyframes rise{from{transform:translateY(22px)}}
+.hero .lead{max-width:46ch;margin-top:24px;font-size:16.5px;color:#3a3b3f;position:relative;z-index:3}
+.stats{display:flex;flex-wrap:wrap;gap:14px 38px;margin-top:28px;position:relative;z-index:3}
+.stats b{display:block;font:400 clamp(48px,6vw,68px)/.9 var(--f-d);font-variant-numeric:tabular-nums}
+.stats span{font:800 10px var(--f-w);font-stretch:125%;letter-spacing:.22em;text-transform:uppercase;color:var(--mute)}
+.marquee{overflow:hidden;background:var(--ink);padding:14px 0;position:relative}
+.marquee::before,.marquee::after{content:"";position:absolute;top:0;bottom:0;width:60px;z-index:2}
+.marquee::before{left:0;background:linear-gradient(90deg,var(--ink),transparent)}
+.marquee::after{right:0;background:linear-gradient(270deg,var(--ink),transparent)}
+.track{display:flex;gap:12px;width:max-content;animation:mq 70s linear infinite}
+.marquee:hover .track{animation-play-state:paused}
+.track a{flex:0 0 auto;width:92px;aspect-ratio:4/5;border-radius:8px;overflow:hidden;opacity:.85;transition:opacity .2s,transform .2s}
+.track a:hover{opacity:1;transform:translateY(-3px)}
+.track img{width:100%;height:100%;object-fit:cover;display:block}
+@keyframes mq{to{transform:translateX(-50%)}}
+@media (min-width:901px) and (max-width:1180px){.hero-car{right:0;top:290px;width:40%}}
+@media (min-width:701px) and (max-width:900px){.hero-car{position:relative;right:auto;top:auto;width:min(620px,88%);margin:6px auto 0;display:block}}
+@media (max-width:700px){.hero-car{position:relative;right:auto;top:auto;width:112%;max-width:none;margin:4px -6% -6px;display:block}.hero h1{margin-top:28px}}
+
+.tabs{background:rgba(255,255,255,.92)}
+.tabs .wrap{padding-block:0;gap:2px}
+.tab{font:800 12px var(--f-b);text-transform:uppercase;letter-spacing:.1em;border-radius:0;padding:17px 14px;position:relative}
+.tab:hover{background:transparent;color:var(--ink)}
+.tab[aria-selected="true"]{background:transparent;color:var(--ink)}
+.tab::after{content:"";position:absolute;left:14px;right:14px;bottom:0;height:3px;background:var(--red);transform:scaleX(0);transform-origin:left;transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+.tab[aria-selected="true"]::after{transform:scaleX(1)}
+
+.eyebrow{font-family:var(--f-w);font-stretch:125%;font-weight:800;letter-spacing:.28em;font-size:10.5px}
+.sec h2{font-family:var(--f-d);font-weight:400;text-transform:uppercase;font-size:clamp(42px,6vw,76px);line-height:.88;letter-spacing:.004em}
+.sec h2 em{font-family:inherit;font-style:normal;color:var(--red)}
+.sec h3{font-family:var(--f-d)!important;font-weight:400!important;font-size:clamp(32px,3.8vw,44px)!important;text-transform:uppercase;letter-spacing:.005em!important;line-height:.92}
+.quote{font-family:var(--f-b);font-style:normal;font-weight:700;font-size:clamp(19px,2.2vw,24px);line-height:1.3;letter-spacing:-.01em}
+.quote::before{content:"\201C";display:block;font-family:var(--f-d);font-size:96px;line-height:.62;color:var(--red)}
+.refcard .q{font-family:var(--f-b);font-style:normal;font-weight:600;font-size:15px;line-height:1.45;border-left:3px solid var(--red);padding-left:11px}
+.num{font-family:var(--f-d);font-weight:400;font-size:25px;letter-spacing:.02em;width:52px;height:52px}
+.st h3{font-size:19px;font-weight:800;letter-spacing:-.02em}
+.box,.refcard,.sc,.fontbox{transition:transform .3s cubic-bezier(.2,.8,.2,1),box-shadow .3s}
+.box:hover,.refcard:hover{transform:translateY(-4px);box-shadow:0 18px 36px -22px rgba(0,0,0,.4)}
+.sc:hover{box-shadow:0 14px 30px -24px rgba(0,0,0,.45)}
+.refcard .im img{transition:transform .7s cubic-bezier(.2,.8,.2,1)}
+.refcard:hover .im img{transform:scale(1.06)}
+.sum h2{color:#fff}
+
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px}
+.tile{position:relative;aspect-ratio:4/3;border:0;border-radius:18px;overflow:hidden;cursor:pointer;text-align:left;padding:0;color:#fff;background:#111;font-family:var(--f-b)}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+.tile.car img{object-fit:contain;inset:auto -6% 18% -6%;width:112%;height:62%}
+.tile::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 35%,rgba(0,0,0,.78) 100%)}
+.tile:hover img{transform:scale(1.07)}
+.tile:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.tile .tc{position:absolute;left:18px;top:16px;z-index:2;font:800 10px var(--f-w);font-stretch:125%;letter-spacing:.24em;text-transform:uppercase;background:rgba(255,255,255,.92);color:var(--ink);border-radius:999px;padding:5px 10px}
+.tile b{position:absolute;left:18px;bottom:36px;z-index:2;font:400 clamp(40px,4.4vw,52px)/.9 var(--f-d);text-transform:uppercase}
+.tile .td{position:absolute;left:18px;right:18px;bottom:14px;z-index:2;font-size:13px;font-weight:600;opacity:.92}
+
+.pane.in>*{animation:rise .7s cubic-bezier(.2,.8,.2,1) both}
+.pane.in>:nth-child(2){animation-delay:.06s}.pane.in>:nth-child(3){animation-delay:.12s}.pane.in>:nth-child(4){animation-delay:.18s}.pane.in>:nth-child(n+5){animation-delay:.24s}
+.pane.in .tiles>*,.pane.in .grid3>*,.pane.in .list>*{animation:rise .7s cubic-bezier(.2,.8,.2,1) both}
+.pane.in .tiles>:nth-child(2),.pane.in .grid3>:nth-child(2),.pane.in .list>:nth-child(2){animation-delay:.08s}
+.pane.in .tiles>:nth-child(3),.pane.in .grid3>:nth-child(3),.pane.in .list>:nth-child(3){animation-delay:.16s}
+.pane.in .tiles>:nth-child(n+4),.pane.in .grid3>:nth-child(n+4),.pane.in .list>:nth-child(n+4){animation-delay:.24s}
+@media (prefers-reduced-motion:reduce){.car-hint{display:none}.hero-car{cursor:default}}
+@media (prefers-reduced-motion:reduce){.hero h1 .ch,.hero-car,.car-tilt img,.car-floor,.lamp,.car-run,.speed,.car-shine,.track,.pane.in>*,.pane.in .tiles>*,.pane.in .grid3>*,.pane.in .list>*{animation:none}}
+</style>
+</html>
