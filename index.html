@@ -61,7 +61,7 @@ ul.clean{margin:0;padding-left:1.1em;display:grid;gap:6px}
 .natal-hd{border-left:3px solid #c40f22;padding:4px 0 4px 20px;margin:0 0 22px}
 .natal-hd h3{font-size:clamp(20px,2.8vw,26px);font-weight:900;letter-spacing:-.02em;line-height:1.12;margin:6px 0 10px}
 .natal-hd h3 em{font-family:var(--f-s);font-style:italic;font-weight:400;letter-spacing:0}
-.natal-plan{margin:16px 0 14px}.natal-levar{margin-bottom:14px}
+.natal-plan{margin:16px 0 14px}.reftop{display:grid;grid-template-columns:110px 1fr;gap:16px;align-items:start;border:1px solid var(--line);border-radius:12px;padding:12px;margin-bottom:16px;background:#fff}.reftop img{width:110px;height:138px;object-fit:cover;border-radius:8px}.reftop b{display:block;font-size:16px;margin:2px 0}.reftop .txt{margin:6px 0 10px;font-size:14px}.natal-levar{margin-bottom:14px}
 .k{font-size:11.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);margin-bottom:4px}
 .tblw{overflow-x:auto;border:1px solid var(--line);border-radius:14px;background:var(--paper)}
 table{border-collapse:collapse;width:100%;min-width:560px;font-size:14px}
@@ -582,6 +582,7 @@ r('R$ 11,5 bilhões de investimento','Sai. Esse dado fica com a montadora.',1)+
 r('"Feito para durar! Feito para o BRASIL!"','"Feito para durar." + selo de até 10 anos de garantia.')+
 '</div>'}
 function refArt(ids){return '<div class="rvrow'+(ids.length==1?' one':'')+'">'+ids.map(k=>{const r=REF[k];const media=r.vid?'<video src="video/'+r.vid+'" poster="img/ref/'+r.img+'" autoplay muted loop playsinline controls preload="metadata"></video>':'<img src="img/ref/'+r.img+'" alt="'+esc(r.t)+'" loading="lazy">';return '<figure class="rv'+(k=='quadrado'?' bad':'')+'">'+(k=='quadrado'?'<span class="tagbad">Antes</span>':'')+media+'<figcaption><b>'+esc(r.who)+'</b><span>'+esc(r.q)+'</span>'+(r.url?'<a href="'+r.url+'" target="_blank" rel="noopener">Abrir no Instagram ↗</a>':'')+'</figcaption></figure>'}).join('')+'</div>'}
+function refTop(ids){if(!ids||!ids.length)return '';return ids.map(id=>{const r=REF[id];return '<div class="reftop"><img src="img/ref/'+r.img+'" alt="" loading="lazy"><div><div class="k">Referência do Instagram</div><b>'+esc(r.t)+'</b><p class="mini">'+esc(r.who)+'</p><p class="txt">'+esc(r.d)+'</p>'+(r.url?'<a class="btn sm" href="'+r.url+'" target="_blank" rel="noopener">Ver o post</a>':'')+'</div></div>'}).join('')}
 function refChips(ids){if(!ids||!ids.length)return '<p class="mini">Sem link específico; vale a regra geral da aba Designer.</p>';return '<div class="refs">'+ids.map(id=>{const r=REF[id];const inner='<img src="img/ref/'+r.img+'" alt="" loading="lazy"><span>'+esc(r.who)+'</span>';return r.url?'<a class="rf" href="'+r.url+'" target="_blank" rel="noopener">'+inner+'</a>':'<span class="rf">'+inner+'</span>'}).join('')+'</div>'}
 
 /* ---------- peças de arte (rascunhos) ---------- */
@@ -758,32 +759,32 @@ const C=[
 ];
 
 const NAT=[
-{id:'N1',t:'Fachada iluminada: o Papai Noel na vitrine',para:'D1 (animação da designer)',quando:'Começo da noite',
+{id:'N1',t:'Papai Noel olhando o Toyota na vitrine da nossa loja',sub:'Conteúdo: animação de Natal para o feed (peça D1) · Gravar no começo da noite',
  obj:'É a base do nosso Natal no feed. A designer coloca o Papai Noel e a neve por cima, e o Toyota aparece puxando o trenó no lugar das renas. Do nosso lado, o que ajudaria é a fachada bonita, acesa, e o carro brilhando na vitrine.',
  gancho:'"Este ano, as renas tiraram folga." Quem rola o feed reconhece a loja do bairro e dá risada com o Toyota puxando o trenó.',
  takes:['A fachada inteira, de frente, com o logo aceso','A fachada em 3/4, do outro lado da rua','A vitrine, com o carro iluminado por dentro','Um olhar de fora para dentro da vitrine, na altura do ombro, sem ninguém no quadro: é onde o Papai Noel entra na animação','Uma SW4 ou Hilux de frente, faróis acesos, de baixo para cima: vira o carro puxando o trenó'],
  dicas:[['Por que a fachada','A Dê citou as páginas de shopping, que ambientam a fachada real no tema. É a nossa loja que aparece, e não um Papai Noel de banco de imagem.'],['Para a designer','Planos mais parados facilitam a animação por cima.']],refs:['natal']},
-{id:'N2',t:'AMOR: o logo do carro vira a letra O',para:'D11',quando:'Noite, com o salão vazio',
+{id:'N2',t:'O logo Toyota vira a letra O da palavra AMOR',sub:'Conteúdo: Reels curto para o feed (peça D11) · Gravar à noite, com o salão vazio',
  obj:'Na linha do Reel do Creta. O salão à noite, quase escuro, e a câmera chegando devagar até a grade. A designer escreve AMOR com o logo Toyota no lugar do O.',
  gancho:'Uma palavra só. Quem ama o carro que tem se reconhece, e quem ainda não tem fica com vontade.',
  takes:['A aproximação até a frente do carro, na altura do logo da grade','O final com o logo no centro, segurando um pouco','O mesmo movimento com outro modelo, se der (Corolla Cross, Yaris Cross, Hilux)','O farol acendendo, de perto'],
  dicas:[['Variações','O mesmo take serve para NOVO, GOSTO e ORGULHO. Todas têm O, então dá para render mais de um post.']],refs:['love']},
-{id:'N3',t:'O presente que atravessa gerações',para:'D2 (estático)',quando:'Tarde',
+{id:'N3',t:'Carrinho de brinquedo antigo embaixo da árvore, com um Toyota ao fundo',sub:'Conteúdo: foto para o feed (peça D2) · Gravar à tarde',
  obj:'Uma foto só, com sutileza, na lógica do ioiô da Volvo: um carrinho de brinquedo antigo embaixo da árvore e, ao fundo, desfocado, um Toyota de verdade. A ideia de que o Toyota dura aparece sem ninguém precisar dizer.',
  gancho:'Quem já teve um carrinho assim, ou deu um para o filho, sente na hora. A mensagem de durabilidade chega pelo afeto.',
  takes:['O carrinho embaixo da árvore, com o Toyota desfocado ao fundo','Uma versão com o carrinho dentro de uma caixa de presente aberta','Um vídeo curto com o foco passando do carrinho para o carro'],
  dicas:[['Uma ideia','Se o carrinho for de alguém da equipe e tiver história, ela pode virar a legenda.']],refs:['volvo']},
-{id:'N4',t:'O laço vermelho',para:'Entregas de dezembro (C2 e D8) e stories',quando:'Tarde, ou numa entrega',
+{id:'N4',t:'Laço vermelho no carro: o presente do ano',sub:'Conteúdo: stories e entregas de dezembro · Gravar à tarde ou numa entrega',
  obj:'O carro como o presente do ano. Serve para as entregas de dezembro e para os stories da semana do Natal.',
  gancho:'"Tem presente que não cabe embaixo da árvore." O cliente se imagina recebendo a chave.',
  takes:['O carro no salão com o laço vermelho no capô','A mão puxando a fita e o carro aparecendo','A chave entregue com uma fitinha vermelha','Se tiver entrega no dia: a família vendo o carro com o laço'],
  dicas:[['Por que','É a prova social de que a Dê fala: outra pessoa dizendo que vale a pena, e não a loja.']],refs:['saga']},
-{id:'N5',t:'O seu Toyota na árvore',para:'Reels curto ou estático animado (segunda ideia da D1)',quando:'Tarde',
+{id:'N5',t:'O carro refletido na bolinha da árvore de Natal',sub:'Conteúdo: Reels curto, sem texto · Gravar à tarde',
  obj:'Um detalhe que pouca gente faz: o carro refletido numa bolinha da árvore. É a mesma graça do vídeo da Toyota global com os carros virando enfeite, só que de verdade, na nossa loja.',
  gancho:'Sem texto. A imagem prende pela delicadeza, e no fim só "Feliz Natal".',
  takes:['A bolinha da árvore com o carro refletido nela','O foco passando da bolinha para o carro de verdade','As luzinhas piscando desfocadas'],
  dicas:[['Por que','A Dê pediu sutileza e inteligência nas datas, no lugar do óbvio. Aqui o carro é o enfeite.']],refs:['enfeite']},
-{id:'N6',t:'Cabe o Natal inteiro',para:'Stories, Reels curto e D9 (viagem de fim de ano)',quando:'Tarde',
+{id:'N6',t:'Porta-malas abrindo, cheio de presentes',sub:'Conteúdo: stories e Reels curto · Gravar à tarde',
  obj:'O porta-malas abrindo devagar, cheio de presentes. Conversa com quem vai viajar para a ceia na casa da família.',
  gancho:'"Cabe o Natal inteiro." O espaço do carro aparece sem nenhum número na tela.',
  takes:['O porta-malas abrindo, cheio de presentes','Uma mão colocando o último presente e fechando','A mesma cena com malas de viagem, que serve também para a peça de férias'],
@@ -824,14 +825,14 @@ $('#listD').innerHTML=D.map(d=>card(d.id,d.t,d.fmt+' · '+d.q+(d.tsv?' · T-Serv
  (d.nao?'<div class="dont"><b>6. Evitar:</b> '+esc(d.nao)+'</div>':'')+
  (big(d)||!d.refs.length?'':'<div class="f"><div class="k">Referências para esta peça</div>'+refChips(d.refs)+'</div>')+acts(d.id)+'</div></div>')).join('');
 
-$('#listC').innerHTML=C.map(c=>card(c.id,c.t,c.fmt+' · '+c.uso,
- '<div class="grid2"><div class="fields">'+fld('A ideia',c.obj)+(c.ref?fld('Referência',c.ref):'')+
+$('#listC').innerHTML=C.map(c=>card(c.id,c.t,'Conteúdo: '+c.fmt+' · '+c.uso,
+ refTop(c.refs.slice(0,1))+'<div class="grid2"><div class="fields">'+fld('A ideia',c.obj)+(c.ref?fld('Referência',c.ref):'')+
  (c.takes?'<div class="f"><div class="k">'+(c.takesK||'Sugestão de takes')+'</div><ol class="takes">'+c.takes.map(t=>'<li>'+esc(t)+'</li>').join('')+'</ol></div>':'')+'</div>'+
  '<div class="fields">'+c.mais.map(m=>fld(m[0],m[1],m[0]=='Cuidado'?'':'')).join('')+(c.refs.length?'<div class="f"><div class="k">Referências</div>'+refChips(c.refs)+'</div>':'')+acts(c.id)+'</div></div>')).join('');
 
-$('#listN').innerHTML=NAT.map(n=>card(n.id,n.t,'Para '+n.para+' · '+n.quando,
- '<div class="grid2"><div class="fields">'+fld('A ideia',n.obj)+(n.gancho?fld('O gancho',n.gancho):'')+'<div class="f"><div class="k">Ideias de takes</div><ol class="takes">'+n.takes.map(t=>'<li>'+esc(t)+'</li>').join('')+'</ol></div></div>'+
- '<div class="fields">'+n.dicas.map(m=>fld(m[0],m[1])).join('')+(n.refs.length?'<div class="f"><div class="k">Referência</div>'+refChips(n.refs)+'</div>':'')+acts(n.id)+'</div></div>')).join('');
+$('#listN').innerHTML=NAT.map(n=>card(n.id,n.t,n.sub,
+ refTop(n.refs)+'<div class="grid2"><div class="fields">'+fld('A ideia',n.obj)+(n.gancho?fld('O gancho',n.gancho):'')+'<div class="f"><div class="k">Ideias de takes</div><ol class="takes">'+n.takes.map(t=>'<li>'+esc(t)+'</li>').join('')+'</ol></div></div>'+
+ '<div class="fields">'+n.dicas.map(m=>fld(m[0],m[1])).join('')+acts(n.id)+'</div></div>')).join('');
 
 $('#listS').innerHTML=SOC.map(s=>card(s.id,s.t,s.sub,'<div class="fields">'+s.body.replace('DECK',deck())+acts(s.id)+'</div>')).join('');
 
